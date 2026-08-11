@@ -3540,6 +3540,7 @@ function adaptCompany(j) {
     // コメントシート由来の「会社の思い」。GASの buildVoiceFromComment_() が返す構造を保持する。
     voice: j.voice || null,
     comment: j.comment || null,
+    history_note: j.history_note || (j.hero && j.hero.history_note) || '',
     hero: j.hero || null,
     materials: j.materials || []
   };
@@ -5538,6 +5539,23 @@ else sfInitStageTabs();
     set('.co-hook-current', company.mission || (company.hero && company.hero.one_liner) || company.one_liner || company.summary || 'この会社の変化を見る。');
     set('.co-overview-current', company.summary || company.biz_desc || company.mission || '');
     set('.detail-one-line-text', (company.voice && company.voice.growth_story) || (company.comment && company.comment.growth_story) || (company.hero && company.hero.storyline) || company.storyline || (company.hero && company.hero.one_liner) || company.one_liner || company.mission || company.summary || 'この会社の事業・成長・発信から、いまの変化を見ていきます。');
+
+    let historyNoteEl = document.querySelector('.detail-history-note');
+    const historyNoteText = company.history_note || (company.hero && company.hero.history_note) || '';
+    if (historyNoteText) {
+      if (!historyNoteEl) {
+        historyNoteEl = document.createElement('div');
+        historyNoteEl.className = 'detail-history-note';
+        historyNoteEl.style.cssText = 'margin:-3px 0 12px;padding:10px 12px;border:1px solid #E3D6BE;background:#FFF9EE;border-radius:10px;font-size:11.5px;line-height:1.7;color:#5E5140;max-width:920px;';
+        const anchor = document.querySelector('.detail-one-line');
+        if (anchor) anchor.insertAdjacentElement('afterend', historyNoteEl);
+      }
+      historyNoteEl.innerHTML = '<b style="display:block;color:#6E4F20;margin-bottom:2px;">法人履歴について</b>' + esc(historyNoteText);
+      historyNoteEl.style.display = 'block';
+    } else if (historyNoteEl) {
+      historyNoteEl.style.display = 'none';
+    }
+
     set('.detail-storyline-text', (company.hero && company.hero.storyline) || company.storyline || company.summary || '数字や出来事だけでなく、会社がどこへ向かっているかを確認します。');
     const chips = document.querySelector('.co-hero-chips');
     if(chips){
@@ -5567,6 +5585,8 @@ else sfInitStageTabs();
     set('.co-hook-current', message || '企業データを取得できませんでした。');
     set('.co-overview-current', '時間をおいて再読み込みしてください。');
     set('.detail-one-line-text', '');
+    const historyNoteEl = document.querySelector('.detail-history-note');
+    if (historyNoteEl) historyNoteEl.style.display = 'none';
   }
 
   async function loadAndApplyDetail(id, tab){
