@@ -97,7 +97,7 @@ main{max-width:1280px;margin:0 auto;padding:28px 30px 76px}.section{margin-botto
 @media(max-width:960px){.hero-inner{grid-template-columns:1fr}.grid-4{grid-template-columns:repeat(2,1fr)}.grid-3{grid-template-columns:repeat(2,1fr)}.grid-6{grid-template-columns:repeat(3,1fr)}.rich-summary,.news-rich-grid,.investor-grid{grid-template-columns:1fr 1fr}.company-list-row{grid-template-columns:150px 1fr}.company-list-row .why{grid-column:2;text-align:left}.ticker-row,.activity-row,.news-row{grid-template-columns:100px 1fr}.ticker-row .date,.activity-row .date,.news-row .date{grid-column:2;text-align:left}.link-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:640px){.topbar{padding:0 16px}.topbar .tagline{display:none}.view-tab{padding:4px 8px;font-size:10.5px}.hero,.detail-hero-current{padding:30px 16px 24px}.hero h1,.co-hook-current{font-size:25px}.soft-search{min-width:0;width:100%}.hero-actions .btn{width:100%}main,.detail-workspace{padding:22px 16px 64px}.grid-2,.grid-3,.grid-4,.grid-6,.today-read,.co-signal-strip,.reading-strip-current,.rich-kpi-grid,.product-ladder,.moat-grid,.news-rich-grid,.investor-grid,.rich-summary,.link-grid{grid-template-columns:1fr}.feature{width:260px}.bottom-cta,.next-cta{flex-direction:column;align-items:flex-start}.company-list-row,.ticker-row,.activity-row,.source-ledger-row,.voice-chapter-rich,.timeline.rich .tl-item{grid-template-columns:1fr}.source-ledger-row .trust,.company-list-row .why,.ticker-row .date,.activity-row .date,.news-row .date{text-align:left}.co-header-main{padding:18px}.co-tabbar{padding:10px 18px}.co-tab{flex:1}.map-row{grid-template-columns:1fr}.timeline.rich .tl-why{grid-column:auto}.quote-card blockquote{font-size:15px}.hero-search-soft{display:block}.hero-search-soft span{display:block;margin-bottom:8px}}
 
-/* --- Simplified BASE2 adjustments: remove noisy labels/tags/notes while preserving structure --- */
+/* --- BASE2 adjustments: remove noisy labels/tags/notes while preserving structure --- */
 .section-head,.detail-section-head{align-items:center;margin-bottom:12px}
 .section-title,.detail-section-title{border-left:3px solid var(--navy);padding-left:10px}
 .hero p{max-width:620px;font-size:14px;line-height:1.9}
@@ -649,6 +649,7 @@ main{max-width:1280px;margin:0 auto;padding:28px 30px 76px}.section{margin-botto
 }
 
 /* === Japanese section descriptions === */
+.sf-loading-placeholder{padding:16px 14px;border:1px dashed var(--line,#DDE3EA);border-radius:10px;background:#fff;color:var(--muted,#7A8494);font-size:11.5px;line-height:1.6;min-width:240px}
 .sf-section-desc{
   margin:6px 0 0 16px;
   font-size:12.2px;
@@ -1494,8 +1495,8 @@ main{max-width:1280px;margin:0 auto;padding:28px 30px 76px}.section{margin-botto
 <aside class="sf-stage-intro">
 <div class="sf-stage-badge" id="sf-stage-badge">Seed / Pre-A</div>
 <h3 id="sf-stage-heading">これから形になる会社</h3>
-<p id="sf-stage-description">課題設定や初期プロダクト、創業チームの背景から、これからの伸びしろを見ていくフェーズです。</p>
-<div class="sf-stage-mini"><strong id="sf-stage-count">5</strong><span>社をピックアップ</span></div>
+<p id="sf-stage-description">企業データを読み込んでいます。</p>
+<div class="sf-stage-mini"><strong id="sf-stage-count">0</strong><span>社をピックアップ</span></div>
 </aside>
 <div aria-live="polite" class="sf-stage-card-row" id="sf-stage-cards"></div>
 </div>
@@ -1505,463 +1506,67 @@ main{max-width:1280px;margin:0 auto;padding:28px 30px 76px}.section{margin-botto
 <div class="section-head"><div><h2 class="section-title">今週の注目企業を見てみる</h2><p class="sf-section-desc">最近の発表や採用・事業の動きから、今週気になった会社をピックアップしています。</p></div><a class="more">もっと見る →</a></div>
 <div class="sf-card-group">
 <h3 class="sf-subhead">Series C以降の注目企業</h3>
-<div class="sf-card-shelf">
-<article class="sf-activity-card" style="--card-line:#1A5EC2">
-<div class="sf-card-meta"><span class="sf-card-label">シリーズC以降</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>SmartHR</span></div>
-<h3 class="sf-card-title">労務から、人事データの入口へ広がる動きが続く。</h3>
-<p class="sf-card-desc">人的資本経営や給与領域まで、扱うテーマが少しずつ広がっている。</p>
-<div class="sf-card-foot"><span class="muted">最近の活動へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card" style="--card-line:#0F7A64">
-<div class="sf-card-meta"><span class="sf-card-label">シリーズC以降</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>LayerX</span></div>
-<h3 class="sf-card-title">バックオフィスとAIの接点で、新しい発信が増えている。</h3>
-<p class="sf-card-desc">請求書処理から、企業のお金と書類の流れ全体へ広がる。</p>
-<div class="sf-card-foot"><span class="muted">最近の活動へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card" style="--card-line:#A86010">
-<div class="sf-card-meta"><span class="sf-card-label">シリーズC以降</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>CADDi</span></div>
-<h3 class="sf-card-title">図面データを起点に、製造業の判断を変える動き。</h3>
-<p class="sf-card-desc">調達・図面・サプライヤー情報をつなぐ流れが見える。</p>
-<div class="sf-card-foot"><span class="muted">最近の活動へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card" style="--card-line:#5A3FBF">
-<div class="sf-card-meta"><span class="sf-card-label">シリーズC以降</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>LegalOn</span></div>
-<h3 class="sf-card-title">契約審査から、法務AIの使われ方が広がっている。</h3>
-<p class="sf-card-desc">専門性の高い業務に、AIがどう入り込むかが見える。</p>
-<div class="sf-card-foot"><span class="muted">最近の活動へ</span><a>情報ソース ↗</a></div>
-</article>
-</div>
+<div class="sf-card-shelf"><div class="sf-loading-placeholder">データを読み込んでいます。</div></div>
 </div>
 <div class="sf-card-group">
 <h3 class="sf-subhead">Series A/Bの注目企業</h3>
-<div class="sf-card-shelf">
-<article class="sf-activity-card" style="--card-line:#C02020">
-<div class="sf-card-meta"><span class="sf-card-label">シリーズA/B</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>HERP</span></div>
-<h3 class="sf-card-title">採用のやりとりを、チームで見えるようにする会社。</h3>
-<p class="sf-card-desc">候補者体験と採用データを起点に、採用活動の裏側を整える。</p>
-<div class="sf-card-foot"><span class="muted">最近の活動へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card" style="--card-line:#1A5EC2">
-<div class="sf-card-meta"><span class="sf-card-label">シリーズA/B</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>estie</span></div>
-<h3 class="sf-card-title">不動産の情報を、使えるデータに変える会社。</h3>
-<p class="sf-card-desc">オフィスや不動産取引の見えにくさを、データでほどいている。</p>
-<div class="sf-card-foot"><span class="muted">最近の活動へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card" style="--card-line:#0F7A64">
-<div class="sf-card-meta"><span class="sf-card-label">シリーズA/B</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>カミナシ</span></div>
-<h3 class="sf-card-title">紙と電話が残る現場を、スマホで変える会社。</h3>
-<p class="sf-card-desc">食品・小売・製造など、現場業務のBefore / Afterが見えやすい。</p>
-<div class="sf-card-foot"><span class="muted">最近の活動へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card" style="--card-line:#A86010">
-<div class="sf-card-meta"><span class="sf-card-label">シリーズA/B</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>Ubie</span></div>
-<h3 class="sf-card-title">医療の入口で、患者と医療機関をつなぐ会社。</h3>
-<p class="sf-card-desc">症状検索や受診体験から、医療の手前にある不安を軽くする。</p>
-<div class="sf-card-foot"><span class="muted">最近の活動へ</span><a>情報ソース ↗</a></div>
-</article>
-</div>
+<div class="sf-card-shelf"><div class="sf-loading-placeholder">データを読み込んでいます。</div></div>
 </div>
 </section>
 <section class="sf-top-section" id="growth">
 <div class="section-head"><div><h2 class="section-title">変化のサインから探す</h2><p class="sf-section-desc">社員数、資金調達、前回発表からの時間など、会社の変化が見えやすいサインを集めました。</p></div><a class="more">変化を見る →</a></div>
 <div class="sf-card-group">
 <h3 class="sf-subhead">社員数の伸びから見る注目企業</h3>
-<div class="sf-card-row">
-<article class="sf-activity-card sf-growth-card" style="--card-line:#1A5EC2">
-<div class="sf-growth-top"><span class="sf-growth-label">組織拡大</span><span class="sf-growth-date">2025年時点</span></div>
-<div class="sf-growth-metric"><strong>×11.0</strong><span>倍</span></div>
-<div class="sf-growth-period">2020年 3名 → 2025年 330名</div>
-<div class="sf-growth-visual">
-<div class="sf-growth-bars">
-<div class="sf-growth-bar-wrap"><div class="sf-growth-bar" style="height:8px"></div><div class="sf-growth-bar-label">'20 3名</div></div>
-<div class="sf-growth-bar-wrap"><div class="sf-growth-bar after" style="height:48px"></div><div class="sf-growth-bar-label">'25 330名</div></div>
-</div>
-</div>
-<div class="sf-growth-company"><i></i><span>株式会社インフキュリオン</span></div>
-</article>
-<article class="sf-activity-card sf-growth-card" style="--card-line:#0F7A64">
-<div class="sf-growth-top"><span class="sf-growth-label">組織拡大</span><span class="sf-growth-date">2025年時点</span></div>
-<div class="sf-growth-metric"><strong>×55.0</strong><span>倍</span></div>
-<div class="sf-growth-period">2022年 4名 → 2025年 220名</div>
-<div class="sf-growth-visual">
-<div class="sf-growth-bars">
-<div class="sf-growth-bar-wrap"><div class="sf-growth-bar" style="height:7px"></div><div class="sf-growth-bar-label">'22 4名</div></div>
-<div class="sf-growth-bar-wrap"><div class="sf-growth-bar after" style="height:48px"></div><div class="sf-growth-bar-label">'25 220名</div></div>
-</div>
-</div>
-<div class="sf-growth-company"><i></i><span>Terra Charge株式会社</span></div>
-</article>
-<article class="sf-activity-card sf-growth-card" style="--card-line:#A86010">
-<div class="sf-growth-top"><span class="sf-growth-label">組織拡大</span><span class="sf-growth-date">2025年時点</span></div>
-<div class="sf-growth-metric"><strong>×52.7</strong><span>倍</span></div>
-<div class="sf-growth-period">2024年 30名 → 2025年 1,581名</div>
-<div class="sf-growth-visual">
-<div class="sf-growth-bars">
-<div class="sf-growth-bar-wrap"><div class="sf-growth-bar" style="height:13px"></div><div class="sf-growth-bar-label">'24 30名</div></div>
-<div class="sf-growth-bar-wrap"><div class="sf-growth-bar after" style="height:48px"></div><div class="sf-growth-bar-label">'25 1,581名</div></div>
-</div>
-</div>
-<div class="sf-growth-company"><i></i><span>newmo株式会社</span></div>
-</article>
-<article class="sf-activity-card sf-growth-card" style="--card-line:#C02020">
-<div class="sf-growth-top"><span class="sf-growth-label">組織拡大</span><span class="sf-growth-date">2025年時点</span></div>
-<div class="sf-growth-metric"><strong>×50.0</strong><span>倍</span></div>
-<div class="sf-growth-period">2019年 3名 → 2025年 150名</div>
-<div class="sf-growth-visual">
-<div class="sf-growth-bars">
-<div class="sf-growth-bar-wrap"><div class="sf-growth-bar" style="height:8px"></div><div class="sf-growth-bar-label">'19 3名</div></div>
-<div class="sf-growth-bar-wrap"><div class="sf-growth-bar after" style="height:48px"></div><div class="sf-growth-bar-label">'25 150名</div></div>
-</div>
-</div>
-<div class="sf-growth-company"><i></i><span>京都フュージョニアリング株式会社</span></div>
-</article>
-</div>
+<div class="sf-card-row"><div class="sf-loading-placeholder">データを読み込んでいます。</div></div>
 </div>
 <div class="sf-card-group">
 <h3 class="sf-subhead">資金調達の動きから見る注目企業</h3>
-<div class="sf-card-row">
-<article class="sf-activity-card sf-growth-card" style="--card-line:#1A5EC2">
-<div class="sf-growth-top"><span class="sf-growth-label">資金調達</span><span class="sf-growth-date">2026.06</span></div>
-<div class="sf-growth-metric"><strong>累計 120億円</strong></div>
-<div class="sf-funding-track"><span class="sf-funding-step">Series B</span><span class="sf-funding-line"></span><span class="sf-funding-step">C</span><span class="sf-funding-line"></span><span class="sf-funding-step">D</span></div>
-<div class="sf-growth-company"><i></i><span>CADDi</span></div>
-<p class="sf-card-desc" style="margin-top:8px">製造業データ基盤への投資が続く。</p>
-</article>
-<article class="sf-activity-card sf-growth-card" style="--card-line:#0F7A64">
-<div class="sf-growth-top"><span class="sf-growth-label">資金調達</span><span class="sf-growth-date">2026.06</span></div>
-<div class="sf-growth-metric"><strong>今回 70億円</strong></div>
-<div class="sf-funding-track"><span class="sf-funding-step">Series C</span><span class="sf-funding-line"></span><span class="sf-funding-step">D</span></div>
-<div class="sf-growth-company"><i></i><span>LayerX</span></div>
-<p class="sf-card-desc" style="margin-top:8px">バックオフィスAIへの広がりが見える。</p>
-</article>
-<article class="sf-activity-card sf-growth-card" style="--card-line:#A86010">
-<div class="sf-growth-top"><span class="sf-growth-label">資金調達</span><span class="sf-growth-date">2026.06</span></div>
-<div class="sf-growth-metric"><strong>累計 90億円</strong></div>
-<div class="sf-funding-track"><span class="sf-funding-step">Series B</span><span class="sf-funding-line"></span><span class="sf-funding-step">C</span></div>
-<div class="sf-growth-company"><i></i><span>Ubie</span></div>
-<p class="sf-card-desc" style="margin-top:8px">医療の入口を広げるための資金が集まる。</p>
-</article>
-<article class="sf-activity-card sf-growth-card" style="--card-line:#5A3FBF">
-<div class="sf-growth-top"><span class="sf-growth-label">資金調達</span><span class="sf-growth-date">2026.06</span></div>
-<div class="sf-growth-metric"><strong>今回 35億円</strong></div>
-<div class="sf-funding-track"><span class="sf-funding-step">Series A</span><span class="sf-funding-line"></span><span class="sf-funding-step">B</span></div>
-<div class="sf-growth-company"><i></i><span>estie</span></div>
-<p class="sf-card-desc" style="margin-top:8px">不動産データ整備への期待が見える。</p>
-</article>
-</div>
+<div class="sf-card-row"><div class="sf-loading-placeholder">データを読み込んでいます。</div></div>
 </div>
 <div class="sf-card-group">
 <h3 class="sf-subhead">次の発表が気になる企業</h3>
-<div class="sf-card-row">
-<article class="sf-activity-card sf-growth-card note-card" style="--card-line:#0F7A64">
-<div class="sf-card-meta"><span class="sf-card-label">調達から2年以上</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>カミナシ</span></div>
-<h3 class="sf-card-title">前回の大型調達から時間が経ち、次の成長発信に注目したい会社。</h3>
-<p class="sf-card-desc">現場DXの導入拡大やプロダクトの広がりが、次のニュースにつながるかを見る。</p>
-<div class="sf-card-foot"><span class="muted">届き方へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card sf-growth-card note-card" style="--card-line:#1A5EC2">
-<div class="sf-card-meta"><span class="sf-card-label">調達から2年以上</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>HERP</span></div>
-<h3 class="sf-card-title">採用管理領域で、次の資金調達や事業拡張の動きが気になる会社。</h3>
-<p class="sf-card-desc">採用市場の変化に合わせて、プロダクトの広がりが出てくるかを見る。</p>
-<div class="sf-card-foot"><span class="muted">届き方へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card sf-growth-card note-card" style="--card-line:#A86010">
-<div class="sf-card-meta"><span class="sf-card-label">調達から2年以上</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>estie</span></div>
-<h3 class="sf-card-title">不動産データ領域で、継続的な事業進捗が気になる会社。</h3>
-<p class="sf-card-desc">不動産業界のデータ基盤化が、どこまで広がるかを見たい。</p>
-<div class="sf-card-foot"><span class="muted">届き方へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card sf-growth-card note-card" style="--card-line:#5A3FBF">
-<div class="sf-card-meta"><span class="sf-card-label">調達から2年以上</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>Hacobu</span></div>
-<h3 class="sf-card-title">物流現場の課題に長く向き合い、次の成長発信が気になる会社。</h3>
-<p class="sf-card-desc">人手不足や物流2024年問題のあと、どの動きが出るかを見る。</p>
-<div class="sf-card-foot"><span class="muted">届き方へ</span><a>情報ソース ↗</a></div>
-</article>
-</div>
+<div class="sf-card-row"><div class="sf-loading-placeholder">データを読み込んでいます。</div></div>
 </div>
 </section>
 <section class="sf-top-section" id="learning">
 <div class="section-head"><div><h2 class="section-title">会社の見方から探す</h2><p class="sf-section-desc">事業、届き方、組織、働き方、創業の思い、転換点。会社の面白さを見つけるための入口です。</p></div><a class="more">視点をもっと見る →</a></div>
 <div class="sf-card-group">
 <h3 class="sf-subhead">事業・届き方から見る</h3>
-<div class="sf-card-row">
-<article class="sf-activity-card" style="--card-line:#1A5EC2">
-<div class="sf-card-meta"><span class="sf-card-label">事業</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>CADDi</span></div>
-<h3 class="sf-card-title">図面や調達情報を起点に、製造業の流れを変える事業として見える。</h3>
-<p class="sf-card-desc">何を押さえれば産業全体が変わるかを考える入口になる。</p>
-<div class="sf-card-foot"><span class="muted">この視点へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card" style="--card-line:#1A5EC2">
-<div class="sf-card-meta"><span class="sf-card-label">事業</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>LayerX</span></div>
-<h3 class="sf-card-title">請求書処理から、お金や書類の流れ全体へ広がる事業として読める。</h3>
-<p class="sf-card-desc">最初の入り口とその後の広がり方がわかりやすい。</p>
-<div class="sf-card-foot"><span class="muted">この視点へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card" style="--card-line:#0F7A64">
-<div class="sf-card-meta"><span class="sf-card-label">届き方</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>SmartHR</span></div>
-<h3 class="sf-card-title">登録社数やARRの広がりから、国内SaaSとしての厚みが見えてくる。</h3>
-<p class="sf-card-desc">数字の大きさだけでなく、どこに広がっているかを見る入口。</p>
-<div class="sf-card-foot"><span class="muted">この視点へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card" style="--card-line:#0F7A64">
-<div class="sf-card-meta"><span class="sf-card-label">届き方</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>LayerX</span></div>
-<h3 class="sf-card-title">事業の広がりと資金の入り方の両面から、今の勢いが見える。</h3>
-<p class="sf-card-desc">複数テーマを同時に育てる会社の見方につながる。</p>
-<div class="sf-card-foot"><span class="muted">この視点へ</span><a>情報ソース ↗</a></div>
-</article>
-</div>
+<div class="sf-card-row"><div class="sf-loading-placeholder">データを読み込んでいます。</div></div>
 </div>
 <div class="sf-card-group">
 <h3 class="sf-subhead">組織・働き方から見る</h3>
-<div class="sf-card-row">
-<article class="sf-activity-card" style="--card-line:#5A3FBF">
-<div class="sf-card-meta"><span class="sf-card-label">組織</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>SmartHR</span></div>
-<h3 class="sf-card-title">拡大組織の中で、採用やカルチャーの発信が多い会社として見える。</h3>
-<p class="sf-card-desc">大きくなる中で何を大事にしているかが外から読める。</p>
-<div class="sf-card-foot"><span class="muted">この視点へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card" style="--card-line:#5A3FBF">
-<div class="sf-card-meta"><span class="sf-card-label">組織</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>LayerX</span></div>
-<h3 class="sf-card-title">新規事業が増える中で、組織づくりの考え方も発信されている。</h3>
-<p class="sf-card-desc">事業と組織を同時に育てる会社として面白い。</p>
-<div class="sf-card-foot"><span class="muted">この視点へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card" style="--card-line:#A86010">
-<div class="sf-card-meta"><span class="sf-card-label">働き方</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>カミナシ</span></div>
-<h3 class="sf-card-title">現場で働く人の日々の仕事を軽くすることが、働き方の改善につながっている。</h3>
-<p class="sf-card-desc">業務効率化が、働きやすさにもつながることがわかる。</p>
-<div class="sf-card-foot"><span class="muted">この視点へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card" style="--card-line:#A86010">
-<div class="sf-card-meta"><span class="sf-card-label">働き方</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>Ubie</span></div>
-<h3 class="sf-card-title">医療に関わる人の働き方や、生活者との接点も含めて見えてくる。</h3>
-<p class="sf-card-desc">事業の先にある働き方の変化も感じられる。</p>
-<div class="sf-card-foot"><span class="muted">この視点へ</span><a>情報ソース ↗</a></div>
-</article>
-</div>
+<div class="sf-card-row"><div class="sf-loading-placeholder">データを読み込んでいます。</div></div>
 </div>
 <div class="sf-card-group">
 <h3 class="sf-subhead">創業の思い・転換点から見る</h3>
-<div class="sf-card-row">
-<article class="sf-activity-card" style="--card-line:#B58A4A">
-<div class="sf-card-meta"><span class="sf-card-label">創業の思い</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>SmartHR</span></div>
-<h3 class="sf-card-title">紙や手作業が残る人事労務を軽くするという始まりが見える。</h3>
-<p class="sf-card-desc">最初の課題意識に、会社らしさがよく出る。</p>
-<div class="sf-card-foot"><span class="muted">この視点へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card" style="--card-line:#B58A4A">
-<div class="sf-card-meta"><span class="sf-card-label">創業の思い</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>カミナシ</span></div>
-<h3 class="sf-card-title">現場で働く人の手間を減らしたいという思いから始まっている。</h3>
-<p class="sf-card-desc">単なるDXではなく、働く人の困りごとに近いところから入っている。</p>
-<div class="sf-card-foot"><span class="muted">この視点へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card" style="--card-line:#C02020">
-<div class="sf-card-meta"><span class="sf-card-label">転換点</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>CADDi</span></div>
-<h3 class="sf-card-title">受発注の支援から、製造業データ全体へ視点が広がっている。</h3>
-<p class="sf-card-desc">会社が何を起点に次へ進んだかが見える。</p>
-<div class="sf-card-foot"><span class="muted">この視点へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card" style="--card-line:#C02020">
-<div class="sf-card-meta"><span class="sf-card-label">転換点</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>LayerX</span></div>
-<h3 class="sf-card-title">バックオフィス支援から、AI活用までテーマを広げている。</h3>
-<p class="sf-card-desc">ひとつの事業に閉じず、変わっていく会社として読める。</p>
-<div class="sf-card-foot"><span class="muted">この視点へ</span><a>情報ソース ↗</a></div>
-</article>
+<div class="sf-card-row"><div class="sf-loading-placeholder">データを読み込んでいます。</div></div>
 </div>
-</div>
-</section><section class="sf-top-section" id="thoughts">
+</section>
+<section class="sf-top-section" id="thoughts">
 <div class="section-head"><div><h2 class="section-title">企業の思いから探す</h2><p class="sf-section-desc">創業者が見ていた課題や、事業に込めた考え方から、会社の奥にあるストーリーを見ていきます。</p></div><a class="more">もっと見る →</a></div>
 <div class="sf-card-group">
 <h3 class="sf-subhead">創業の背景から見る</h3>
-<div class="sf-card-row">
-<article class="sf-activity-card sf-story-card" style="--card-line:#B58A4A">
-<div class="sf-card-meta"><span class="sf-card-label">創業者が見ていた課題</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>SmartHR</span></div>
-<h3 class="sf-card-title">紙や手作業が残る人事労務を、働く人にとっても会社にとっても軽くする。</h3>
-<p class="sf-card-desc">始まりの課題に、会社らしさが出る。</p>
-<div class="sf-card-foot"><span class="muted">思いを見る</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card sf-story-card" style="--card-line:#B58A4A">
-<div class="sf-card-meta"><span class="sf-card-label">創業者が見ていた課題</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>HERP</span></div>
-<h3 class="sf-card-title">採用の進め方が属人的になりやすいことを、チームでほどく。</h3>
-<p class="sf-card-desc">採用という日常の仕事に向き合う視点が見える。</p>
-<div class="sf-card-foot"><span class="muted">思いを見る</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card sf-story-card" style="--card-line:#0F7A64">
-<div class="sf-card-meta"><span class="sf-card-label">事業に込めた思想</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>カミナシ</span></div>
-<h3 class="sf-card-title">現場で働く人が、面倒な記録や確認に追われすぎないようにする。</h3>
-<p class="sf-card-desc">プロダクトの裏にある考え方を見る。</p>
-<div class="sf-card-foot"><span class="muted">思いを見る</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card sf-story-card" style="--card-line:#0F7A64">
-<div class="sf-card-meta"><span class="sf-card-label">事業に込めた思想</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>LayerX</span></div>
-<h3 class="sf-card-title">人が本来向き合うべき仕事に時間を使えるようにする。</h3>
-<p class="sf-card-desc">事務作業の自動化にどんな願いがあるかが見える。</p>
-<div class="sf-card-foot"><span class="muted">思いを見る</span><a>情報ソース ↗</a></div>
-</article>
-</div>
+<div class="sf-card-row"><div class="sf-loading-placeholder">データを読み込んでいます。</div></div>
 </div>
 <div class="sf-card-group">
 <h3 class="sf-subhead">目指す世界から見る</h3>
-<div class="sf-card-row">
-<article class="sf-activity-card sf-story-card" style="--card-line:#1A5EC2">
-<div class="sf-card-meta"><span class="sf-card-label">市場から見た強み</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>CADDi</span></div>
-<h3 class="sf-card-title">製造業に散らばる図面や調達情報を、次の判断に使える形にしていく。</h3>
-<p class="sf-card-desc">市場の見方にも会社の思想が出る。</p>
-<div class="sf-card-foot"><span class="muted">思いを見る</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card sf-story-card" style="--card-line:#1A5EC2">
-<div class="sf-card-meta"><span class="sf-card-label">市場から見た強み</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>estie</span></div>
-<h3 class="sf-card-title">不動産の見えにくい情報を、日々の判断に使えるデータへ変えていく。</h3>
-<p class="sf-card-desc">複雑な市場をどう読み解くかに強みがある。</p>
-<div class="sf-card-foot"><span class="muted">思いを見る</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card sf-story-card" style="--card-line:#5A3FBF">
-<div class="sf-card-meta"><span class="sf-card-label">これから目指す世界</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>SmartHR</span></div>
-<h3 class="sf-card-title">働く人にまつわる情報をつなぎ、その人らしく働ける社会をつくる。</h3>
-<p class="sf-card-desc">人事労務のその先にある世界観が感じられる。</p>
-<div class="sf-card-foot"><span class="muted">思いを見る</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card sf-story-card" style="--card-line:#5A3FBF">
-<div class="sf-card-meta"><span class="sf-card-label">これから目指す世界</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>Ubie</span></div>
-<h3 class="sf-card-title">生活者と医療の距離を近づけ、適切な受診につながる世界を目指す。</h3>
-<p class="sf-card-desc">事業の先にある未来像が伝わる。</p>
-<div class="sf-card-foot"><span class="muted">思いを見る</span><a>情報ソース ↗</a></div>
-</article>
-</div>
+<div class="sf-card-row"><div class="sf-loading-placeholder">データを読み込んでいます。</div></div>
 </div>
 </section>
 <section class="sf-top-section" id="other">
 <div class="section-head"><div><h2 class="section-title">最近の動きから探す</h2><p class="sf-section-desc">経営体制、新サービス、事業提携など、会社の変化につながるニュースを切り口別にまとめました。</p></div><a class="more">もっと見る →</a></div>
 <div class="sf-other-block">
 <h3 class="sf-mini-subhead">経営体制の変化から見る</h3>
-<div class="sf-card-row">
-<article class="sf-activity-card" style="--card-line:#1A5EC2">
-<div class="sf-card-meta"><span class="sf-card-label">CxO採用</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>SmartHR</span></div>
-<h3 class="sf-card-title">経営体制の強化から、次の事業フェーズが見えやすい会社。</h3>
-<p class="sf-card-desc">組織が大きくなる中で、経営チームにどんな役割が増えるかを見る。</p>
-<div class="sf-card-foot"><span class="muted">最近の活動へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card" style="--card-line:#0F7A64">
-<div class="sf-card-meta"><span class="sf-card-label">CxO採用</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>LayerX</span></div>
-<h3 class="sf-card-title">複数事業を伸ばすための経営人材の入り方に注目したい会社。</h3>
-<p class="sf-card-desc">新しいテーマが増えるほど、経営体制の変化も会社の見どころになる。</p>
-<div class="sf-card-foot"><span class="muted">最近の活動へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card" style="--card-line:#5A3FBF">
-<div class="sf-card-meta"><span class="sf-card-label">CxO採用</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>LegalOn</span></div>
-<h3 class="sf-card-title">グローバルやAI展開に合わせた経営チームの変化が気になる会社。</h3>
-<p class="sf-card-desc">専門性の高い事業をどう広げるか、経営体制からも見えてくる。</p>
-<div class="sf-card-foot"><span class="muted">最近の活動へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card" style="--card-line:#A86010">
-<div class="sf-card-meta"><span class="sf-card-label">CxO採用</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>Ubie</span></div>
-<h3 class="sf-card-title">医療領域での広がりに合わせた経営体制の変化が気になる会社。</h3>
-<p class="sf-card-desc">医療機関向けと生活者向けの両面をどう伸ばすかを見る。</p>
-<div class="sf-card-foot"><span class="muted">最近の活動へ</span><a>情報ソース ↗</a></div>
-</article>
-</div>
+<div class="sf-card-row"><div class="sf-loading-placeholder">データを読み込んでいます。</div></div>
 </div>
 <div class="sf-other-block">
 <h3 class="sf-mini-subhead">新サービスから見る</h3>
-<div class="sf-card-row">
-<article class="sf-activity-card" style="--card-line:#1A5EC2">
-<div class="sf-card-meta"><span class="sf-card-label">新サービス</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>SmartHR</span></div>
-<h3 class="sf-card-title">労務管理から、給与・人事・人的資本領域へ広がっている。</h3>
-<p class="sf-card-desc">最初の業務課題から、どの隣接領域へ進んでいるかを見る。</p>
-<div class="sf-card-foot"><span class="muted">最近の活動へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card" style="--card-line:#0F7A64">
-<div class="sf-card-meta"><span class="sf-card-label">新サービス</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>LayerX</span></div>
-<h3 class="sf-card-title">請求書処理を起点に、AIを使った新しい業務支援へ広がっている。</h3>
-<p class="sf-card-desc">バックオフィスのどの作業が次に変わるかが見えやすい。</p>
-<div class="sf-card-foot"><span class="muted">最近の活動へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card" style="--card-line:#A86010">
-<div class="sf-card-meta"><span class="sf-card-label">新サービス</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>カミナシ</span></div>
-<h3 class="sf-card-title">現場記録だけでなく、周辺業務にも広がる余地がある会社。</h3>
-<p class="sf-card-desc">紙と電話が残る現場で、次にどこを軽くするかを見る。</p>
-<div class="sf-card-foot"><span class="muted">最近の活動へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card" style="--card-line:#5A3FBF">
-<div class="sf-card-meta"><span class="sf-card-label">新サービス</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>CADDi</span></div>
-<h3 class="sf-card-title">図面データを起点に、製造業の複数業務へ広がっている。</h3>
-<p class="sf-card-desc">データをどこまで事業の中心にできるかが見どころ。</p>
-<div class="sf-card-foot"><span class="muted">最近の活動へ</span><a>情報ソース ↗</a></div>
-</article>
-</div>
+<div class="sf-card-row"><div class="sf-loading-placeholder">データを読み込んでいます。</div></div>
 </div>
 <div class="sf-other-block">
 <h3 class="sf-mini-subhead">事業提携から見る</h3>
-<div class="sf-card-row">
-<article class="sf-activity-card" style="--card-line:#1A5EC2">
-<div class="sf-card-meta"><span class="sf-card-label">事業提携</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>CADDi</span></div>
-<h3 class="sf-card-title">製造業の既存プレイヤーとの接点から、広がり方が見える会社。</h3>
-<p class="sf-card-desc">産業の中に入り込むには、どこと組むかも大事な見どころになる。</p>
-<div class="sf-card-foot"><span class="muted">最近の活動へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card" style="--card-line:#0F7A64">
-<div class="sf-card-meta"><span class="sf-card-label">事業提携</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>Ubie</span></div>
-<h3 class="sf-card-title">医療機関や関連サービスとの連携で、使われる場面が広がる会社。</h3>
-<p class="sf-card-desc">単独プロダクトではなく、医療体験全体の中でどう使われるかを見る。</p>
-<div class="sf-card-foot"><span class="muted">最近の活動へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card" style="--card-line:#A86010">
-<div class="sf-card-meta"><span class="sf-card-label">事業提携</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>estie</span></div>
-<h3 class="sf-card-title">不動産会社や金融機関との接点から、データの使われ方が広がる会社。</h3>
-<p class="sf-card-desc">データ基盤は、誰とつながるかで価値が変わる。</p>
-<div class="sf-card-foot"><span class="muted">最近の活動へ</span><a>情報ソース ↗</a></div>
-</article>
-<article class="sf-activity-card" style="--card-line:#5A3FBF">
-<div class="sf-card-meta"><span class="sf-card-label">事業提携</span><span class="sf-card-date">2026.06</span></div>
-<div class="sf-company"><i class="sf-dot"></i><span>LegalOn</span></div>
-<h3 class="sf-card-title">法務・契約業務の周辺サービスとの連携が気になる会社。</h3>
-<p class="sf-card-desc">契約審査だけでなく、業務全体の流れにどう入り込むかを見る。</p>
-<div class="sf-card-foot"><span class="muted">最近の活動へ</span><a>情報ソース ↗</a></div>
-</article>
-</div>
+<div class="sf-card-row"><div class="sf-loading-placeholder">データを読み込んでいます。</div></div>
 </div>
 </section>
 </main>
@@ -1992,7 +1597,7 @@ main{max-width:1280px;margin:0 auto;padding:28px 30px 76px}.section{margin-botto
 <div class="attached-detail-shell">
 <iframe class="attached-detail-frame" srcdoc="&lt;!DOCTYPE html&gt;
 
-&lt;html lang=&quot;ja&quot; data-api-url=&quot;&quot;&gt;
+&lt;html lang=&quot;ja&quot; data-api-url=&quot;https://script.google.com/macros/s/AKfycbzzRfW419IKvKBIGtOjihhshYfd8jGPv8vCMWlJjE2w0b1tRWfYPyfWsGAP2_KJ2hWd/exec&quot;&gt;
 &lt;head&gt;
 &lt;meta charset=&quot;UTF-8&quot;&gt;
 &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;
@@ -3585,7 +3190,7 @@ body{overflow:hidden!important;background:#fff!important}
       &lt;p class=&quot;top-hero-sub&quot;&gt;資金調達、社員数、プロダクト、組織から、企業の「いま」を探せます。&lt;/p&gt;
 
       &lt;form class=&quot;top-hero-search&quot; onsubmit=&quot;event.preventDefault();topDoSearch()&quot;&gt;
-        &lt;input id=&quot;top-searchbox&quot; type=&quot;text&quot; placeholder=&quot;企業名 / 業界 / キーワードで探す（例：FinTech、SmartHR、組織）&quot; autocomplete=&quot;off&quot;&gt;
+        &lt;input id=&quot;top-searchbox&quot; type=&quot;text&quot; placeholder=&quot;企業名 / 業界 / キーワードで探す（例：FinTech、製造、組織）&quot; autocomplete=&quot;off&quot;&gt;
         &lt;button type=&quot;submit&quot;&gt;検索&lt;/button&gt;
       &lt;/form&gt;
 
@@ -3863,8 +3468,6 @@ body{overflow:hidden!important;background:#fff!important}
 // ════════════════════════════════════════════════
 let DB = {};
 
-const STARTUPFILE_FALLBACK_COMPANY = null;
-const STARTUPFILE_FALLBACK_INDEX = [];
 
 // JSON（build_company_json.py 出力）→ 画面が期待する形へ変換
 function adaptCompany(j) {
@@ -3965,31 +3568,17 @@ const API_URL = window.STARTUPFILE_API_URL
 
 async function fetchCompany(id) {
   if (DB[id]) return DB[id];
-
-  // ① GAS API が設定されていれば、そこから1社の詳細を取得
-  if (API_URL) {
-    try {
-      const res = await fetch(`${API_URL}?id=${encodeURIComponent(id)}&amp;news=1&amp;nocache=1&amp;t=${Date.now()}`, { cache: 'no-store', redirect: 'follow' });
-      if (res.ok) {
-        const payload = await res.json();
-        if (payload &amp;&amp; payload.company) {
-          DB[id] = adaptCompany(payload.company);
-          return DB[id];
-        }
-      }
-    } catch (e) { /* フォールバックへ */ }
-  }
-
-  // ② フォールバック：同梱のローカルJSON（見本用）
-  const tries = [`data/${id}.json`, `./data/${id}.json`];
-  for (const url of tries) {
-    try {
-      const res = await fetch(url, { cache: 'no-store' });
-      if (!res.ok) continue;
-      const json = await res.json();
-      DB[id] = adaptCompany(json);
+  if (!API_URL) return null;
+  try {
+    const res = await fetch(`${API_URL}?id=${encodeURIComponent(id)}&amp;news=1&amp;nocache=1&amp;t=${Date.now()}`, { cache: 'no-store', redirect: 'follow' });
+    if (!res.ok) return null;
+    const payload = await res.json();
+    if (payload &amp;&amp; payload.company) {
+      DB[id] = adaptCompany(payload.company);
       return DB[id];
-    } catch (e) { /* next */ }
+    }
+  } catch (e) {
+    console.warn('[StartupFile] company load failed', e);
   }
   return null;
 }
@@ -4009,7 +3598,7 @@ const TYPE = {
 // ════════════════════════════════════════════════
 // RENDER
 // ════════════════════════════════════════════════
-let currentId = 'smarthr';
+let currentId = '';
 async function loadCompany(id) {
   currentId = id;
   const c = await fetchCompany(id);
@@ -4390,20 +3979,15 @@ function toggleAcc(btn) {
 
 &lt;/script&gt;
 &lt;script&gt;
-// ── SmartHR Voice — Rich Design (from public URLs) ──
-// Sources: smarthr.co.jp / app.smarthr.jp / smarthr.co.jp/recruit/ / speakerdeck.com/smarthr_pr/
+// ── Company Voice — DB/GAS driven ──
 // ════════════════════════════════════════════════
 // Voice — トピックス（スプレッドシート）から動的生成
 //  各見出しに該当typeのトピックスを振り分けて表示。静的データは持たない。
 // ════════════════════════════════════════════════
 // ════════════════════════════════════════════════
 // Voice — 会社の思い：4章立て・段落形式
-//  ※現在はSmartHR向けのサンプルを仮入れ。
-//    今後「コメント」シートの D列〜T列 から company 単位で参照する想定。
-//    VOICE_SAMPLE の各 section.body / section.sources がD〜T列に対応する。
+//  「コメント」「コメントV」シート由来のデータだけを表示する。
 // ════════════════════════════════════════════════
-const VOICE_SAMPLE = { sections: [], investors: [] };
-
 // ════════════════════════════════════════════════
 // まず見るところ（旧Voiceパネル）
 //   ・Voiceデータが整備済みの企業：「Voice」見出し＋各章＋重要トピックスを表示
@@ -4615,11 +4199,6 @@ function pickImportantTopics(c, limit) {
 // ════════════════════════════════════════════════
 // この会社を見るための6つの視点（まず見るところタブ内）
 // ════════════════════════════════════════════════
-const WHY_COPY_OVERRIDES = {
-  // デザイン確認用。後でDB側に「編集コメント」列を持たせる場合は、ここを置き換える。
-  'SmartHR': 'SmartHRは、紙・ハンコ・郵送に残っていた人事労務の負担を軽くするところから始まり、いまでは従業員データを起点に人事労務・タレントマネジメント・人的資本経営を横断する基盤へ広がっている企業です。使いやすさ、法改正対応、導入企業基盤、周辺サービス連携を背景に、国内SaaSが業務効率化から経営インフラへ進化する流れを確認できます。'
-};
-
 function renderHighlights(c, lastEmp, lastFund) {
   const wrap = document.getElementById('co-highlights');
   const textEl = document.getElementById('co-highlights-text');
@@ -4638,9 +4217,6 @@ function renderHighlights(c, lastEmp, lastFund) {
 
 function makeWhyInterestingHtml(c, lastEmp, lastFund) {
   if (!c) return '';
-
-  const override = WHY_COPY_OVERRIDES[c.name];
-  if (override) return boldFirstSentenceHtml(override);
 
   const name = c.name || 'この企業';
   const desc = cleanHighlightText(c.summary || c.biz_desc || c.mission || '');
@@ -4915,18 +4491,16 @@ function renderNews(id) {
 let COMPANY_INDEX = [];   // [{company_id,name,color,summary,sector1,founded}]
 
 async function loadCompanyIndex() {
-  const tries = ['data/index.json', './data/index.json'];
-  // GAS方式なら API_URL（一覧）も使える
-  if (API_URL) tries.unshift(`${API_URL}?t=${Date.now()}`);
-  for (const url of tries) {
-    try {
-      const res = await fetch(url, { cache: 'no-store' });
-      if (!res.ok) continue;
-      const j = await res.json();
-      if (Array.isArray(j.companies)) { COMPANY_INDEX = j.companies; return; }
-    } catch (e) { /* next */ }
+  COMPANY_INDEX = [];
+  if (!API_URL) return;
+  try {
+    const res = await fetch(`${API_URL}?t=${Date.now()}`, { cache: 'no-store', redirect: 'follow' });
+    if (!res.ok) return;
+    const j = await res.json();
+    if (Array.isArray(j.companies)) COMPANY_INDEX = j.companies;
+  } catch (e) {
+    console.warn('[StartupFile] company index load failed', e);
   }
-  if (!COMPANY_INDEX.length) COMPANY_INDEX = [];
 }
 
 function dotColor(c){ return c &amp;&amp; /^#/.test(c) ? c : 'var(--slate,#5A6A80)'; }
@@ -5005,10 +4579,7 @@ async function bootstrap(){
 async function initDetail(reqId, reqTab, reqSub){
   await loadCompanyIndex();
   let firstId = reqId || 'c0001';
-  if (!reqId &amp;&amp; COMPANY_INDEX.length) {
-    const sm = COMPANY_INDEX.find(c =&gt; /smarthr/i.test(c.name||'') || /smarthr/i.test(c.company_id||''));
-    firstId = sm ? sm.company_id : COMPANY_INDEX[0].company_id;
-  }
+  if (!reqId &amp;&amp; COMPANY_INDEX.length) firstId = COMPANY_INDEX[0].company_id;
   renderSidebar('');
   await loadCompany(firstId);
   const c = DB[firstId];
@@ -5040,12 +4611,11 @@ function showSetupNotice(){
   div.style.cssText = 'position:fixed;left:50%;top:80px;transform:translateX(-50%);z-index:300;max-width:600px;width:calc(100% - 32px);background:#fff;border:1px solid #E2E5EA;border-left:4px solid #E8632B;border-radius:10px;box-shadow:0 12px 40px rgba(0,0,0,.18);padding:18px 20px;font-family:var(--sans),sans-serif;color:#16202E;line-height:1.7;font-size:13px';
   div.innerHTML = `
     &lt;div style=&quot;font-weight:700;font-size:14px;margin-bottom:6px&quot;&gt;⚠ データに接続できていません&lt;/div&gt;
-    &lt;div&gt;${apiSet ? 'GASの接続先は設定されていますが、企業データを取得できませんでした。GASの再デプロイ・公開権限・/exec URLを確認してください。' : 'サイトの枠は表示できていますが、企業データの取得先が設定されていません。次のいずれかが必要です。'}&lt;/div&gt;
+    &lt;div&gt;${apiSet ? 'GASの接続先は設定されていますが、企業データを取得できませんでした。GASの再デプロイ・公開権限・/exec URLを確認してください。' : '企業データの取得先であるGAS WebアプリURLが設定されていません。'}&lt;/div&gt;
     &lt;ul style=&quot;margin:10px 0 4px;padding-left:18px&quot;&gt;
-      &lt;li style=&quot;margin-bottom:6px&quot;&gt;&lt;b&gt;方法①（推奨）&lt;/b&gt;：GASを設定し、このHTML冒頭の &lt;code style=&quot;background:#F1F3F5;padding:1px 5px;border-radius:4px&quot;&gt;data-api-url=&quot;&quot;&lt;/code&gt; に &lt;code style=&quot;background:#F1F3F5;padding:1px 5px;border-radius:4px&quot;&gt;/exec&lt;/code&gt; URLを貼る。${apiSet ? '&lt;br&gt;&lt;span style=&quot;color:#137333&quot;&gt;→ URLは設定済みです。GASを「新しいバージョン」で再デプロイし、アクセス権が利用者に許可されているか確認してください。&lt;/span&gt;' : '&lt;br&gt;&lt;span style=&quot;color:#B42318&quot;&gt;→ 現在URLは未設定です。&lt;/span&gt;'}&lt;/li&gt;
-      &lt;li&gt;方法②：&lt;code style=&quot;background:#F1F3F5;padding:1px 5px;border-radius:4px&quot;&gt;data/&lt;/code&gt; フォルダ（企業JSON）も同じ場所に置く。&lt;/li&gt;
+      &lt;li style=&quot;margin-bottom:6px&quot;&gt;&lt;b&gt;GAS接続&lt;/b&gt;：このHTML冒頭の &lt;code style=&quot;background:#F1F3F5;padding:1px 5px;border-radius:4px&quot;&gt;data-api-url=&quot;&quot;&lt;/code&gt; に &lt;code style=&quot;background:#F1F3F5;padding:1px 5px;border-radius:4px&quot;&gt;/exec&lt;/code&gt; URLを貼る。${apiSet ? '&lt;br&gt;&lt;span style=&quot;color:#137333&quot;&gt;→ URLは設定済みです。GASを「新しいバージョン」で再デプロイし、アクセス権が利用者に許可されているか確認してください。&lt;/span&gt;' : '&lt;br&gt;&lt;span style=&quot;color:#B42318&quot;&gt;→ 現在URLは未設定です。&lt;/span&gt;'}&lt;/li&gt;
     &lt;/ul&gt;
-    &lt;div style=&quot;margin-top:8px;font-size:12px;color:#717A86&quot;&gt;詳しくは同梱の SETUP_GAS.md / GITHUB実装ガイド.md をご覧ください。&lt;/div&gt;
+    
     &lt;button onclick=&quot;this.parentElement.remove()&quot; style=&quot;position:absolute;top:12px;right:14px;border:none;background:none;font-size:16px;color:#9AA3AE;cursor:pointer&quot;&gt;✕&lt;/button&gt;`;
   document.body.appendChild(div);
 }
@@ -5054,7 +4624,7 @@ function showSetupNotice(){
   if (btn) toggleAcc(btn);
 })();
 
-// ===== SmartHR News Dashboard (injected) =====
+// ===== StartupFile News Dashboard =====
 let _smNewsInited = false;
 function initSmNews() {
   if (_smNewsInited) return;
@@ -5089,10 +4659,9 @@ const PERIODS = [
 const INITIAL_SHOW = 10; // 11件以上はアコーディオン（10件表示→残りを展開）
 
 // ════════════════════════════════════════════════
-//  フィード（収集元横断のサンプル。本番は各RSS/APIから自動取得）
+//  フィードはGASの「ニュース」シートから取得する。
 //  date は YYYY-MM-DD。src は SRC のキー。
 // ════════════════════════════════════════════════
-// ↓ 既定はオフライン用サンプル。本番では data/{company}.json を読み込んで置き換える。
 let FEED = [];
 // ════════════════════════════════════════════════
 //  描画
@@ -5218,38 +4787,21 @@ function adoptFeed(arr){
   return true;
 }
 
-// 最近の動きを取得して表示用FEEDに差し替える。
-//  ① GAS方式（API_URL設定済み）→ ?news={id} で保存済み最近の動きを取得
-//  ② フォールバック：ローカル data/{id}.json（items形式）
-//  どちらも無ければ既定サンプルのまま（オフライン動作）
+// 最近の動きはGASの「ニュース」シートから取得する。
 async function loadFeedData(companyId){
-  // ① GAS から保存済み最近の動き
-  if (typeof API_URL !== 'undefined' &amp;&amp; API_URL) {
-    try{
-      const res = await fetch(`${API_URL}?news=${encodeURIComponent(companyId)}&amp;t=${Date.now()}`, {cache:'no-store', redirect:'follow'});
-      if(res.ok){
-        const json = await res.json();
-        if(json &amp;&amp; adoptFeed(json.news_items)){
-          markNewsLive_();
-          return true;
-        }
-      }
-    }catch(e){ /* フォールバックへ */ }
+  if (!API_URL) return false;
+  try{
+    const res = await fetch(`${API_URL}?news=${encodeURIComponent(companyId)}&amp;t=${Date.now()}`, {cache:'no-store', redirect:'follow'});
+    if(!res.ok) return false;
+    const json = await res.json();
+    if(json &amp;&amp; adoptFeed(json.news_items)){
+      markNewsLive_();
+      return true;
+    }
+  }catch(e){
+    console.warn('[StartupFile] news load failed', e);
   }
-  // ② ローカルJSON
-  const candidates = [`data/${companyId}.json`, `./data/${companyId}.json`];
-  for(const url of candidates){
-    try{
-      const res = await fetch(url, {cache:'no-store'});
-      if(!res.ok) continue;
-      const json = await res.json();
-      if(adoptFeed(json.items)){
-        markNewsLive_(json.updated_at);
-        return true;
-      }
-    }catch(e){ /* 次の候補へ */ }
-  }
-  return false; // フォールバック（サンプル表示）
+  return false;
 }
 
 function markNewsLive_(updatedAt){
@@ -5278,7 +4830,7 @@ async function loadAll(){
   }
 }
 
-// 最近の動き未取得時の表示（SmartHR固定サンプルは出さない）
+// 最近の動き未取得時の表示
 function renderNewsEmpty(){
   const boardEl = document.getElementById('board');
   if(!boardEl) return;
@@ -5316,7 +4868,7 @@ function renderNewsEmpty(){
 document.getElementById('disclaimer').innerHTML = `
   &lt;strong&gt;最近の動きについて：&lt;/strong&gt; 公開された情報を公開日で「直近1ヶ月／1年／3年」に振り分けて表示します（各区間は重複なし。各カラムは該当するものすべてを掲載し、11件以上は10件表示＋アコーディオンで展開）。
   収集元は、公式サイト関連RSS・PR TIMES・Google最近の動きRSS・IP Force・J-GLOBAL・各社公式ブログRSS・note RSS。各アイテムの収集元はバッジで示します。
-  自動取得データが未配置の企業では、サンプルではなく「最近の動き未取得」を表示し、収集元リンクへ誘導します。本番ではGAS側の日次バッチで各RSSを取得・重複排除し、公開日の降順で並べます。`;
+  自動取得データが未配置の企業では、「最近の動き未取得」を表示し、収集元リンクへ誘導します。本番ではGAS側の日次バッチで各RSSを取得・重複排除し、公開日の降順で並べます。`;
 window.loadAll = loadAll;
   loadAll();
 }
@@ -5666,9 +5218,12 @@ function topDiscoverRandom(){
   location.href = topDetailLink(cid, 'focus');
 }
 function topFilterBySector(name){
-  if(!TOP_DATA) return;
-  const n = TOP_DATA.shelves.sectors.find(s=&gt;s.name===name)?.count || '?';
-  alert(`「${name}」で絞り込み — まだプロトタイプです（${n}社）`);
+  if(!TOP_DATA || !TOP_DATA.companies) return;
+  const hits = TOP_DATA.companies.filter(c =&gt; [c.sector1,c.sector2,c.domain1,c.domain2].some(v =&gt; String(v||'').includes(name)));
+  if(!hits.length) return;
+  const c = hits[Math.floor(Math.random() * hits.length)];
+  const cid = c.id || c.company_id || c.cid;
+  location.href = topDetailLink(cid, 'focus');
 }
 
 function topComingSoon(e){
@@ -5677,40 +5232,24 @@ function topComingSoon(e){
 }
 
 async function initTop(){
-  // ① GAS方式（API_URL設定済み）→ ?toppage=1
-  //    ※現時点ではGAS側未実装の場合があるため、主に data/top.json をフォールバックとして使用
-  // ② ローカル data/top.json
-  const tries = [];
-  if (typeof API_URL !== 'undefined' &amp;&amp; API_URL) {
-    tries.push(`${API_URL}?toppage=1&amp;t=${Date.now()}`);
+  if (!API_URL) return;
+  try {
+    const res = await fetch(`${API_URL}?toppage=1&amp;t=${Date.now()}`, { cache: 'no-store', redirect: 'follow' });
+    if(!res.ok) return;
+    const j = await res.json();
+    if(!j || !j.shelves) return;
+    TOP_DATA = j;
+    topRenderHero(TOP_DATA.meta);
+    topRenderHeroTags();
+    topRenderFeatured(TOP_DATA.shelves.featured || []);
+    topRenderRecentChanges();
+    topRenderFunding(TOP_DATA.shelves.funding || []);
+    topRenderGrowing(TOP_DATA.shelves.growing || []);
+    topRenderSectors(TOP_DATA.shelves.sectors || []);
+    topRenderDeck(TOP_DATA.shelves.deck || []);
+  } catch(e) {
+    console.warn('[StartupFile] top load failed', e);
   }
-  tries.push('data/top.json');
-  let loaded = false;
-  for (const url of tries) {
-    try {
-      const res = await fetch(url, { cache: 'no-store', redirect: 'follow' });
-      if(!res.ok) continue;
-      const j = await res.json();
-      if(j &amp;&amp; j.shelves){ TOP_DATA = j; loaded = true; break; }
-    } catch(e) { /* 次の候補へ */ }
-  }
-  if(!loaded){
-    document.querySelector('.top-main').innerHTML = `
-      &lt;div style=&quot;padding:60px 24px;text-align:center;color:var(--text-mute)&quot;&gt;
-        &lt;div style=&quot;font-weight:700;color:var(--text);margin-bottom:8px&quot;&gt;データの読み込みに失敗しました&lt;/div&gt;
-        &lt;div style=&quot;font-size:12px&quot;&gt;GASのURL設定、または data/top.json を確認してください&lt;/div&gt;
-      &lt;/div&gt;`;
-    return;
-  }
-
-  topRenderHero(TOP_DATA.meta);
-  topRenderHeroTags();
-  topRenderFeatured(TOP_DATA.shelves.featured || []);
-  topRenderRecentChanges();
-  topRenderFunding(TOP_DATA.shelves.funding || []);
-  topRenderGrowing(TOP_DATA.shelves.growing || []);
-  topRenderSectors(TOP_DATA.shelves.sectors || []);
-  topRenderDeck(TOP_DATA.shelves.deck || []);
 }
 
 // すべての初期化関数が定義された後に起動する
@@ -5751,109 +5290,6 @@ document.querySelectorAll('.tl-filter').forEach(btn=>btn.addEventListener('click
 }));
 </script>
 <script>
-const SF_STAGE_DATA = {
-  seed: {
-    color: '#12345A',
-    badge: 'Seed / Pre-A',
-    title: 'これから形になる会社',
-    description: '課題設定や初期プロダクト、創業チームの背景から、これからの伸びしろを見ていくフェーズです。',
-    cta: 'このフェーズの企業を見る',
-    companies: [
-      {name:'LayerX Labs', round:'Seed', copy:'AI・ブロックチェーンなど、新しい経済の仕組みを実験する研究開発組織。', tags:['AI','R&D']},
-      {name:'ミツモア', round:'Pre-A', copy:'見積もり・比較の体験から、サービス選びの不透明さを減らしていく。', tags:['マーケットプレイス']},
-      {name:'palan', round:'Seed', copy:'ARやWebXRを使い、企業が新しい接点をつくれる環境を広げる。', tags:['AR','XR']},
-      {name:'FleGrowth', round:'Seed', copy:'製造現場の見える化を起点に、改善が回りやすい状態をつくる。', tags:['製造','現場']},
-      {name:'PoliPoli', round:'Pre-A', copy:'政策づくりを、企業や市民が参加しやすいプロセスへ近づける。', tags:['GovTech']}
-    ]
-  },
-  a: {
-    color: '#0F7A64',
-    badge: 'Series A',
-    title: '伸び始めた会社',
-    description: 'PMFの兆しが見え、採用・導入・プロダクト改善が加速し始めた会社を見ていきます。',
-    cta: 'Series Aの企業を見る',
-    companies: [
-      {name:'カミナシ', round:'Series A', copy:'現場の点検・記録・確認をデジタル化し、紙に頼る業務を減らしていく。', tags:['現場DX','SaaS']},
-      {name:'ロジラス', round:'Series A', copy:'物流現場のデータと運用をつなぎ、在庫・配送の判断をしやすくする。', tags:['物流','SaaS']},
-      {name:'タイミー', round:'Series A', copy:'働きたい時間と人手がほしい現場をつなぎ、短時間労働の選択肢を広げる。', tags:['HR','働き方']},
-      {name:'PeopleX', round:'Series A', copy:'採用からオンボーディングまで、従業員体験をなめらかにする。', tags:['HR','EX']}
-    ]
-  },
-  b: {
-    color: '#B36A16',
-    badge: 'Series B',
-    title: '広がり始めた会社',
-    description: '単一プロダクトから周辺領域へ広がり、組織化や顧客基盤の拡大が見えてきた会社です。',
-    cta: 'Series Bの企業を見る',
-    companies: [
-      {name:'SmartHR', round:'Series B', copy:'労務手続きを入口に、働く人と組織のデータ基盤へ広がっていく。', tags:['HR','労務']},
-      {name:'HERP', round:'Series B', copy:'採用管理から、チームで採用を進めるための仕組みへ広がる。', tags:['採用','SaaS']},
-      {name:'estie', round:'Series B', copy:'不動産データを整え、オフィス市場の意思決定を支える。', tags:['不動産','データ']},
-      {name:'マネーフォワード', round:'Series B', copy:'会計・請求・経費など、企業のお金まわりの業務をつなげていく。', tags:['FinTech']}
-    ]
-  },
-  c: {
-    color: '#5A3FBF',
-    badge: 'Series C+',
-    title: '大きく変わり始めた会社',
-    description: 'ARR、導入社数、海外展開、M&A、新規事業などから、産業インフラ化の兆しを見るフェーズです。',
-    cta: 'Series C+の企業を見る',
-    companies: [
-      {name:'Ubie', round:'Series C', copy:'症状検索から医療機関支援まで、医療の入口と現場をつなぐ。', tags:['医療','AI']},
-      {name:'CADDi', round:'Series C', copy:'図面や調達データを活用し、製造業のサプライチェーンを変えていく。', tags:['製造','データ']},
-      {name:'LayerX', round:'Series D', copy:'請求・稟議・経費など、バックオフィスの業務とAI活用を広げる。', tags:['AI','経理']},
-      {name:'LegalOn', round:'Series C', copy:'契約レビューや法務ナレッジを、企業の業務フローに組み込んでいく。', tags:['法務','AI']}
-    ]
-  },
-  ipo: {
-    color: '#B44569',
-    badge: '上場後',
-    title: 'さらに進化する会社',
-    description: '上場後も新規事業・M&A・海外展開などを通じて、次の成長曲線を描く会社です。',
-    cta: '上場後の企業を見る',
-    companies: [
-      {name:'freee', round:'IPO+', copy:'会計・人事労務・会社設立まで、小さな会社の経営基盤を広げる。', tags:['SaaS','会計']},
-      {name:'メドレー', round:'IPO+', copy:'医療・介護の採用、予約、オンライン診療など複数の接点を持つ。', tags:['医療','HR']},
-      {name:'ラクスル', round:'IPO+', copy:'印刷・広告・物流など、産業ごとの取引体験を変えていく。', tags:['産業DX']},
-      {name:'マネーフォワード', round:'IPO+', copy:'個人・法人の金融データを軸に、バックオフィスの基盤を広げる。', tags:['FinTech']}
-    ]
-  }
-};
-
-function sfEscapeStageHtml(value){
-  return String(value || '').replace(/[&<>"']/g, s => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[s]));
-}
-function sfRenderStage(stageKey){
-  const data = SF_STAGE_DATA[stageKey] || SF_STAGE_DATA.seed;
-  const panel = document.querySelector('.sf-stage-panel');
-  const badge = document.getElementById('sf-stage-badge');
-  const heading = document.getElementById('sf-stage-heading');
-  const description = document.getElementById('sf-stage-description');
-  const count = document.getElementById('sf-stage-count');
-  const cards = document.getElementById('sf-stage-cards');
-  if(!panel || !badge || !heading || !description || !count || !cards) return;
-
-  panel.style.setProperty('--stage-color', data.color);
-  badge.textContent = data.badge;
-  heading.textContent = data.title;
-  description.textContent = data.description;
-  count.textContent = data.companies.length;
-
-  cards.innerHTML = data.companies.map(c => `
-    <article class="sf-stage-company-card">
-      <div class="sf-stage-logo-row">
-        <div class="sf-stage-round">${sfEscapeStageHtml(c.round)}</div>
-      </div>
-      <h4>${sfEscapeStageHtml(c.name)}</h4>
-      <p>${sfEscapeStageHtml(c.copy)}</p>
-      <div class="sf-stage-tags">${(c.tags || []).map(t => `<span>${sfEscapeStageHtml(t)}</span>`).join('')}</div>
-    </article>
-  `).join('') + `
-    <a class="sf-stage-cta-card" href="#weekly" aria-label="${sfEscapeStageHtml(data.cta)}">
-      <b>${sfEscapeStageHtml(data.cta)}</b>
-      <span>一覧セクションへ</span>
-    </a>`;
-}
 function sfInitStageTabs(){
   const tabs = document.querySelectorAll('.sf-stage-tab');
   if(!tabs.length) return;
@@ -5864,16 +5300,12 @@ function sfInitStageTabs(){
         t.classList.toggle('active', active);
         t.setAttribute('aria-selected', active ? 'true' : 'false');
       });
-      sfRenderStage(tab.dataset.stage || 'seed');
+      if (typeof window.sfRenderStage === 'function') window.sfRenderStage(tab.dataset.stage || 'seed');
     });
   });
-  sfRenderStage(document.querySelector('.sf-stage-tab.active')?.dataset.stage || 'seed');
 }
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', sfInitStageTabs);
-} else {
-  sfInitStageTabs();
-}
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', sfInitStageTabs);
+else sfInitStageTabs();
 </script>
 <script>
 /* =========================================================
@@ -5916,15 +5348,11 @@ if (document.readyState === 'loading') {
   }
 
   async function loadTopData(){
-    const tries = [];
-    if(API_URL) tries.push(`${API_URL}?toppage=1&nocache=1&t=${Date.now()}`);
-    tries.push('data/top.json');
-    for(const url of tries){
-      try{
-        const j = await fetchJson(url);
-        if(j && (j.top_sections || j.shelves || j.companies)){ SF_TOP_DATA = j; return j; }
-      }catch(e){ console.warn('[StartupFile] toppage load failed:', url, e); }
-    }
+    if(!API_URL) return null;
+    try{
+      const j = await fetchJson(`${API_URL}?toppage=1&nocache=1&t=${Date.now()}`);
+      if(j && (j.top_sections || j.shelves || j.companies)){ SF_TOP_DATA = j; return j; }
+    }catch(e){ console.warn('[StartupFile] toppage load failed:', e); }
     return null;
   }
 
