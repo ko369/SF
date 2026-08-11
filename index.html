@@ -4,11 +4,11 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>StartupFile — Simplified BASE2 Mock</title>
+<title>StartupFile — 知らない会社を、少し好きになる入口。</title>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500;700&amp;family=Noto+Sans+JP:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/><style>
 
 /* =========================================================
-   StartupFile mock — cleaned visual system
+   StartupFile — cleaned visual system
    Intent: rich information, fewer colors, lower CSS debt.
    Palette: navy + warm paper + restrained gold accent.
    ========================================================= */
@@ -3863,8 +3863,8 @@ body{overflow:hidden!important;background:#fff!important}
 // ════════════════════════════════════════════════
 let DB = {};
 
-const STARTUPFILE_FALLBACK_COMPANY = {&quot;company_id&quot;:&quot;c0001&quot;,&quot;name&quot;:&quot;SmartHR&quot;,&quot;color&quot;:&quot;#0F7A64&quot;,&quot;mission&quot;:&quot;well-working 労働にまつわる社会課題をなくし、誰もがその人らしく働ける社会をつくる。&quot;,&quot;summary&quot;:&quot;SmartHRは、入社手続き・雇用契約・年末調整などの人事労務をクラウド化するサービスを起点に、従業員データの整備、タレントマネジメント、人的資本経営、給与・周辺業務連携へと提供領域を広げている。&quot;,&quot;biz_desc&quot;:&quot;紙・ハンコ・郵送に残っていた人事労務の非効率をクラウド化し、従業員情報を正しく集め、管理し、活用できる状態をつくる。労務管理から始まったプロダクトは、評価・配置・サーベイ・人的資本開示など、組織の意思決定に関わるデータ基盤へと広がっている。&quot;,&quot;raised_total&quot;:&quot;約467億円（参考モック）&quot;,&quot;latest_round&quot;:&quot;Series E相当&quot;,&quot;location&quot;:&quot;東京都港区&quot;,&quot;sector1&quot;:&quot;HR Tech&quot;,&quot;sector2&quot;:&quot;SaaS / 人事・労務&quot;,&quot;ticker&quot;:&quot;非上場&quot;,&quot;founded&quot;:&quot;2013&quot;,&quot;links&quot;:{&quot;hp&quot;:&quot;https://smarthr.example.com/&quot;,&quot;service&quot;:&quot;https://smarthr.example.com/product/&quot;,&quot;recruit&quot;:&quot;https://smarthr.example.com/recruit/&quot;,&quot;culture&quot;:&quot;https://smarthr.example.com/culture/&quot;,&quot;ir&quot;:&quot;&quot;,&quot;service_doc&quot;:&quot;https://smarthr.example.com/resources/product-guide/&quot;},&quot;headcount&quot;:[{&quot;year&quot;:2015,&quot;count&quot;:10,&quot;source_text&quot;:&quot;内容確認用モック&quot;,&quot;source_url&quot;:&quot;&quot;,&quot;score&quot;:&quot;C&quot;},{&quot;year&quot;:2018,&quot;count&quot;:150,&quot;source_text&quot;:&quot;内容確認用モック&quot;,&quot;source_url&quot;:&quot;&quot;,&quot;score&quot;:&quot;C&quot;},{&quot;year&quot;:2020,&quot;count&quot;:450,&quot;source_text&quot;:&quot;内容確認用モック&quot;,&quot;source_url&quot;:&quot;&quot;,&quot;score&quot;:&quot;C&quot;},{&quot;year&quot;:2022,&quot;count&quot;:800,&quot;source_text&quot;:&quot;内容確認用モック&quot;,&quot;source_url&quot;:&quot;&quot;,&quot;score&quot;:&quot;C&quot;},{&quot;year&quot;:2024,&quot;count&quot;:1200,&quot;source_text&quot;:&quot;内容確認用モック&quot;,&quot;source_url&quot;:&quot;&quot;,&quot;score&quot;:&quot;C&quot;},{&quot;year&quot;:2026,&quot;count&quot;:1590,&quot;source_text&quot;:&quot;内容確認用モック&quot;,&quot;source_url&quot;:&quot;&quot;,&quot;score&quot;:&quot;C&quot;}],&quot;funding&quot;:[{&quot;year&quot;:2015,&quot;round&quot;:&quot;Seed&quot;,&quot;amount&quot;:&quot;1億円&quot;,&quot;note&quot;:&quot;労務クラウド立ち上げ期の資金調達&quot;,&quot;source_text&quot;:&quot;内容確認用モック&quot;,&quot;source_url&quot;:&quot;&quot;,&quot;score&quot;:&quot;C&quot;},{&quot;year&quot;:2017,&quot;round&quot;:&quot;Series A&quot;,&quot;amount&quot;:&quot;15億円&quot;,&quot;note&quot;:&quot;導入企業拡大とプロダクト強化&quot;,&quot;source_text&quot;:&quot;内容確認用モック&quot;,&quot;source_url&quot;:&quot;&quot;,&quot;score&quot;:&quot;C&quot;},{&quot;year&quot;:2019,&quot;round&quot;:&quot;Series B&quot;,&quot;amount&quot;:&quot;61.5億円&quot;,&quot;note&quot;:&quot;中堅・大企業向けの営業体制を強化&quot;,&quot;source_text&quot;:&quot;内容確認用モック&quot;,&quot;source_url&quot;:&quot;&quot;,&quot;score&quot;:&quot;C&quot;},{&quot;year&quot;:2021,&quot;round&quot;:&quot;Series D&quot;,&quot;amount&quot;:&quot;156億円&quot;,&quot;note&quot;:&quot;マルチプロダクト化と採用拡大&quot;,&quot;source_text&quot;:&quot;内容確認用モック&quot;,&quot;source_url&quot;:&quot;&quot;,&quot;score&quot;:&quot;C&quot;},{&quot;year&quot;:2024,&quot;round&quot;:&quot;Series E&quot;,&quot;amount&quot;:&quot;214億円&quot;,&quot;note&quot;:&quot;人的資本経営プラットフォームへの進化を加速&quot;,&quot;source_text&quot;:&quot;内容確認用モック&quot;,&quot;source_url&quot;:&quot;&quot;,&quot;score&quot;:&quot;C&quot;}],&quot;metrics&quot;:[{&quot;year&quot;:2026,&quot;arr&quot;:&quot;200億円超（参考モック）&quot;,&quot;customers&quot;:&quot;80,000社超（参考モック）&quot;,&quot;retention&quot;:&quot;非開示&quot;}],&quot;topics&quot;:[{&quot;year&quot;:2013,&quot;type&quot;:&quot;founder&quot;,&quot;title&quot;:&quot;創業者の労務手続き体験から着想&quot;,&quot;speaker&quot;:&quot;創業背景&quot;,&quot;desc&quot;:&quot;紙の申請書、押印、郵送が前提だった労務手続きに課題を感じたことが出発点。制度は働く人を支えるためにあるのに、手続きの複雑さが企業と従業員双方の負担になっていた。&quot;,&quot;url&quot;:&quot;&quot;,&quot;date&quot;:&quot;2013&quot;},{&quot;year&quot;:2015,&quot;type&quot;:&quot;business&quot;,&quot;title&quot;:&quot;クラウド人事労務ソフトSmartHRを提供開始&quot;,&quot;speaker&quot;:&quot;事業&quot;,&quot;desc&quot;:&quot;入社手続き、雇用契約、年末調整など、どの企業にも発生する人事労務業務をオンライン化。従業員が自分で入力でき、人事担当者が確認・承認できる体験をつくった。&quot;,&quot;url&quot;:&quot;&quot;,&quot;date&quot;:&quot;2015&quot;},{&quot;year&quot;:2018,&quot;type&quot;:&quot;award&quot;,&quot;title&quot;:&quot;導入企業の拡大と市場認知の高まり&quot;,&quot;speaker&quot;:&quot;実績&quot;,&quot;desc&quot;:&quot;人事労務クラウドのカテゴリが広がる中で、SmartHRは使いやすさ、法改正対応、導入企業数を背景に認知を高めた。&quot;,&quot;url&quot;:&quot;&quot;,&quot;date&quot;:&quot;2018&quot;},{&quot;year&quot;:2021,&quot;type&quot;:&quot;org&quot;,&quot;title&quot;:&quot;大型調達を機に組織拡大フェーズへ&quot;,&quot;speaker&quot;:&quot;組織&quot;,&quot;desc&quot;:&quot;プロダクト開発、カスタマーサクセス、エンタープライズ営業を強化。単一プロダクトの成長だけでなく、複数領域を扱う組織への移行が始まった。&quot;,&quot;url&quot;:&quot;&quot;,&quot;date&quot;:&quot;2021&quot;},{&quot;year&quot;:2023,&quot;type&quot;:&quot;workstyle&quot;,&quot;title&quot;:&quot;採用資料や組織の発信が増える&quot;,&quot;speaker&quot;:&quot;カルチャー&quot;,&quot;desc&quot;:&quot;採用・カルチャー・制度に関する発信が増え、働き方や組織づくりの考え方が外部からも読みやすくなった。&quot;,&quot;url&quot;:&quot;&quot;,&quot;date&quot;:&quot;2023&quot;},{&quot;year&quot;:2024,&quot;type&quot;:&quot;business&quot;,&quot;title&quot;:&quot;労務管理から人事データ活用へ拡張&quot;,&quot;speaker&quot;:&quot;事業&quot;,&quot;desc&quot;:&quot;従業員データを起点に、評価、配置、サーベイ、人的資本開示などへ提供領域を拡大。業務効率化だけでなく、人事意思決定を支える基盤になっている。&quot;,&quot;url&quot;:&quot;&quot;,&quot;date&quot;:&quot;2024&quot;},{&quot;year&quot;:2025,&quot;type&quot;:&quot;turning&quot;,&quot;title&quot;:&quot;人的資本経営プラットフォームとしての提供価値を強める&quot;,&quot;speaker&quot;:&quot;これから&quot;,&quot;desc&quot;:&quot;人事労務で蓄積されるデータを、組織状態の可視化や人材活用につなげる方向へ進化。バックオフィスSaaSから経営インフラへの転換が見えている。&quot;,&quot;url&quot;:&quot;&quot;,&quot;date&quot;:&quot;2025&quot;},{&quot;year&quot;:2026,&quot;type&quot;:&quot;business&quot;,&quot;title&quot;:&quot;周辺業務連携と分析機能を強化&quot;,&quot;speaker&quot;:&quot;最近の動き&quot;,&quot;desc&quot;:&quot;給与、勤怠、採用、評価など周辺領域との連携を強め、人事データを横断的に扱える状態を目指している。&quot;,&quot;url&quot;:&quot;&quot;,&quot;date&quot;:&quot;2026&quot;}],&quot;news_sources&quot;:[{&quot;label&quot;:&quot;公式ブログ&quot;,&quot;mode&quot;:&quot;link&quot;},{&quot;label&quot;:&quot;PR TIMES&quot;,&quot;mode&quot;:&quot;link&quot;},{&quot;label&quot;:&quot;採用情報&quot;,&quot;mode&quot;:&quot;link&quot;}],&quot;news_links&quot;:[{&quot;label&quot;:&quot;SmartHR公式サイト（モック）&quot;,&quot;url&quot;:&quot;https://smarthr.example.com/&quot;},{&quot;label&quot;:&quot;SmartHRサービスサイト（モック）&quot;,&quot;url&quot;:&quot;https://smarthr.example.com/product/&quot;}]};
-const STARTUPFILE_FALLBACK_INDEX = [{&quot;company_id&quot;: &quot;c0001&quot;, &quot;name&quot;: &quot;SmartHR&quot;, &quot;color&quot;: &quot;#0F7A64&quot;, &quot;summary&quot;: &quot;人事データの入口&quot;, &quot;sector1&quot;: &quot;HR / SaaS&quot;, &quot;founded&quot;: &quot;2013&quot;}, {&quot;company_id&quot;: &quot;c0002&quot;, &quot;name&quot;: &quot;カミナシ&quot;, &quot;color&quot;: &quot;#1A5EC2&quot;, &quot;summary&quot;: &quot;現場をスマホで変える&quot;, &quot;sector1&quot;: &quot;Field DX&quot;, &quot;founded&quot;: &quot;2016&quot;}, {&quot;company_id&quot;: &quot;c0003&quot;, &quot;name&quot;: &quot;CADDi&quot;, &quot;color&quot;: &quot;#A86010&quot;, &quot;summary&quot;: &quot;図面データから製造業を見る&quot;, &quot;sector1&quot;: &quot;Manufacturing&quot;, &quot;founded&quot;: &quot;2017&quot;}, {&quot;company_id&quot;: &quot;c0004&quot;, &quot;name&quot;: &quot;LayerX&quot;, &quot;color&quot;: &quot;#5A3FBF&quot;, &quot;summary&quot;: &quot;お金の流れとバックオフィス&quot;, &quot;sector1&quot;: &quot;Fintech / AI&quot;, &quot;founded&quot;: &quot;2018&quot;}, {&quot;company_id&quot;: &quot;c0005&quot;, &quot;name&quot;: &quot;HERP&quot;, &quot;color&quot;: &quot;#1A7A3C&quot;, &quot;summary&quot;: &quot;採用管理&quot;, &quot;sector1&quot;: &quot;Recruiting&quot;, &quot;founded&quot;: &quot;2017&quot;}, {&quot;company_id&quot;: &quot;c0006&quot;, &quot;name&quot;: &quot;estie&quot;, &quot;color&quot;: &quot;#C02020&quot;, &quot;summary&quot;: &quot;不動産データ&quot;, &quot;sector1&quot;: &quot;Real Estate&quot;, &quot;founded&quot;: &quot;2018&quot;}, {&quot;company_id&quot;: &quot;c0007&quot;, &quot;name&quot;: &quot;Ubie&quot;, &quot;color&quot;: &quot;#0F7A64&quot;, &quot;summary&quot;: &quot;医療体験&quot;, &quot;sector1&quot;: &quot;HealthTech&quot;, &quot;founded&quot;: &quot;2017&quot;}, {&quot;company_id&quot;: &quot;c0008&quot;, &quot;name&quot;: &quot;LegalOn&quot;, &quot;color&quot;: &quot;#1A5EC2&quot;, &quot;summary&quot;: &quot;契約審査&quot;, &quot;sector1&quot;: &quot;LegalTech&quot;, &quot;founded&quot;: &quot;2017&quot;}];
+const STARTUPFILE_FALLBACK_COMPANY = null;
+const STARTUPFILE_FALLBACK_INDEX = [];
 
 // JSON（build_company_json.py 出力）→ 画面が期待する形へ変換
 function adaptCompany(j) {
@@ -3979,12 +3979,6 @@ async function fetchCompany(id) {
       return DB[id];
     } catch (e) { /* next */ }
   }
-  if (id === 'c0001' || id === 'smarthr') {
-    DB[id] = adaptCompany(STARTUPFILE_FALLBACK_COMPANY);
-    DB['c0001'] = DB[id];
-    DB['smarthr'] = DB[id];
-    return DB[id];
-  }
   return null;
 }
 
@@ -4019,23 +4013,7 @@ async function loadCompany(id) {
   document.querySelector('.content-area').scrollTop = 0;
 }
 
-// ヘッダー用の企業概要文（ミッション直下に表示）
-// デザイン確認用にSmartHRだけ固定文を持たせています。量産時はDBの事業概要を使います。
-const SMARTHR_HEADER_OVERVIEW =
-  'SmartHRは、入社手続き・雇用契約・年末調整などの人事労務をクラウド化するサービスを起点に、従業員データの整備、タレントマネジメント、人的資本経営、給与・周辺業務連携へと提供領域を広げている。';
-
-function isSmartHRCompany(c) {
-  const keys = [
-    c &amp;&amp; c.name,
-    c &amp;&amp; c.company,
-    c &amp;&amp; c.company_id,
-    c &amp;&amp; c.id,
-    c &amp;&amp; c.cid,
-    c &amp;&amp; c.biz_id
-  ].filter(Boolean).join(' ');
-  return /smarthr|スマートhr|スマートHR|株式会社smarthr/i.test(keys);
-}
-
+// 企業概要は全社ともDB/APIの値を表示する。
 function ensureHeaderOverviewElement() {
   let overviewEl = document.getElementById('co-overview');
   if (overviewEl) return overviewEl;
@@ -4052,10 +4030,6 @@ function ensureHeaderOverviewElement() {
 
 function getCompanyOverviewText(c) {
   if (!c) return '';
-
-  // SmartHRはDBの「事業概要」が「HRTech / 労務管理SaaS」という短い分類文のため、
-  // デザイン確認用の企業概要文章を優先して表示する。
-  if (isSmartHRCompany(c)) return SMARTHR_HEADER_OVERVIEW;
 
   return (
     c.biz_desc ||
@@ -4387,17 +4361,7 @@ function toggleAcc(btn) {
 //    今後「コメント」シートの D列〜T列 から company 単位で参照する想定。
 //    VOICE_SAMPLE の各 section.body / section.sources がD〜T列に対応する。
 // ════════════════════════════════════════════════
-const VOICE_SAMPLE = {
-  sections: [
-    { no:'01', title:'創業者が見ていた課題', body:`SmartHRの原点は、紙の申請書、押印、郵送、Excel管理が残る人事労務の現場にある。入社、雇用契約、年末調整、社会保険などの手続きは、働く人にとっても人事担当者にとっても避けて通れない業務でありながら、複雑でミスが起こりやすく、企業の成長に合わせて負担が大きくなりやすい。SmartHRは、この「誰にでも関係するが、なかなか改善されてこなかった業務」をクラウド化し、働く人と組織が手続きではなく本来向き合うべき仕事に時間を使える状態をつくろうとしている。`, sources:[{title:`参考モック：創業背景メモ`, url:`https://smarthr.example.com/story/founder`}] },
-    { no:'02', title:'サービスの内容や特徴', body:`SmartHRは、入社手続き、雇用契約、年末調整、申請・承認、給与明細などの人事労務業務をオンラインで完結できるクラウドサービスとして始まった。従業員自身が入力し、人事担当者が確認し、必要な情報が従業員データベースとして整うため、単なる手続き効率化にとどまらない。そこから評価、配置、サーベイ、人的資本開示、外部サービス連携へと広がることで、日々の業務で蓄積される人事データを、組織の意思決定に使える状態へ変えている点が特徴である。`, sources:[{title:`参考モック：サービス概要`, url:`https://smarthr.example.com/product`}] },
-    { no:'03', title:'マーケット状況と優位性', body:`人事・労務領域は、法改正対応、働き方の多様化、人的資本開示、エンタープライズ企業のDX需要を背景に、継続的なクラウド化余地が大きい領域である。SmartHRの強みは、労務手続きという利用頻度と必然性の高い業務から入り、従業員情報を正しく集められることにある。導入後は人事データが蓄積され、関連業務や外部サービスとの接続が増えるほど、組織内での重要性が高まりやすい。使いやすいUI、法令対応、導入基盤、連携エコシステムが積み上がることで、単機能SaaSではなく人事データの入口としての優位性が生まれている。`, sources:[{title:`参考モック：市場・競争環境メモ`, url:`https://smarthr.example.com/market`}] },
-    { no:'04', title:'事業の展望とこれから目指す世界', body:`今後のSmartHRは、労務管理の効率化だけでなく、働く人と組織の状態を可視化し、より良い人事判断を支える基盤へ進化していく可能性がある。従業員データ、評価、配置、サーベイ、給与、人的資本開示がつながることで、人事部門だけでなく経営層や現場マネージャーも同じ情報をもとに意思決定できるようになる。会社が大きくなるほど、人と組織に関する情報は分断されやすい。SmartHRは、その分断をほどき、誰もが能力を発揮しやすい組織づくりを支えるインフラを目指している。`, sources:[{title:`参考モック：事業展望メモ`, url:`https://smarthr.example.com/future`}] },
-  ],
-  investors:[
-    { name:'Olivia Steedman（Teachers’ Venture Growth Executive Managing Director and Global Head）', round:'シリーズE', year:'2024年7月', txt:`「SmartHRは、人事労務という企業に必ず存在する業務を起点に、従業員データの基盤へと広がっている。導入社数、プロダクトの拡張性、法改正対応力、エンタープライズ領域への浸透を踏まえると、国内SaaSの中でも長期的に経営インフラ化する可能性を持つ会社だと見ている。」`, sources:[{title:`参考モック：投資家コメント`, url:`https://smarthr.example.com/investor-comment`}] },
-  ],
-};
+const VOICE_SAMPLE = { sections: [], investors: [] };
 
 // ════════════════════════════════════════════════
 // まず見るところ（旧Voiceパネル）
@@ -4726,7 +4690,7 @@ function buildTopicPhrase(c) {
 }
 
 // ════════════════════════════════════════════════
-// Detail restructure mock overrides
+// Detail rendering helpers
 // ════════════════════════════════════════════════
 function normalizeTopicType(type) {
   return String(type || '').split(',')[0].trim();
@@ -4738,14 +4702,6 @@ function escapeAttrSafe(v) {
 
 function buildHeaderSignals(c, lastEmp, lastFund) {
   if (!c) return [];
-  if (isSmartHRCompany(c)) {
-    return [
-      {label:'届いているサイン', value:'ARR200億円超'},
-      {label:'使われている広がり', value:'登録社数8万社超'},
-      {label:'向き合うテーマ', value:'人的資本経営'},
-      {label:'変化', value:'労務SaaSからマルチプロダクトへ'},
-    ];
-  }
   const out = [];
   if (lastEmp) out.push({label:'届いているサイン', value:`社員数 ${Number(lastEmp[1] || 0).toLocaleString()}名`});
   if (c.raised) out.push({label:'調達', value:String(c.raised).split('（')[0].split('(')[0]});
@@ -4764,15 +4720,6 @@ function renderHeaderSignals(c, lastEmp, lastFund) {
 }
 
 function getWhyTags(c, title) {
-  if (isSmartHRCompany(c)) {
-    const map = {
-      '届き方':['#ARR成長','#導入社数','#領域拡張'],
-      '創業の思い':['#社会課題','#労務','#働き方'],
-      '事業':['#HRTech','#人的資本','#マルチプロダクト'],
-      '組織':['#カルチャー','#採用発信','#拡大組織'],
-    };
-    return map[title] || [];
-  }
   if (title === '届き方') return ['#届いているサイン','#資金調達'].filter(Boolean);
   if (title === '創業の思い') return ['#ミッション','#創業背景'];
   if (title === '事業') return [c.domain1, c.domain2].filter(Boolean).slice(0,2).map(x =&gt; '#' + String(x).replace(/\s+/g,''));
@@ -4781,12 +4728,6 @@ function getWhyTags(c, title) {
 }
 
 function buildGrowthRead(c, lastEmp, lastFund) {
-  if (isSmartHRCompany(c)) {
-    return {
-      emp:'労務管理SaaSから人材マネジメント・人的資本開示へ事業領域を広げる中で、組織規模も拡大している。',
-      fund:'大型調達後、単一業務の効率化から、人事・経営データを活用するプラットフォーム展開へ移行している。'
-    };
-  }
   let emp = '社員数の推移から、事業拡大・採用強化のタイミングを読み取れます。';
   if (c &amp;&amp; c.emp &amp;&amp; c.emp.length &gt;= 2) {
     const first = c.emp[0];
@@ -4822,35 +4763,6 @@ function switchTabByName(name) {
 }
 
 function makeWhyCards(c, lastEmp, lastFund) {
-  if (isSmartHRCompany(c)) {
-    return [
-      {
-        kicker:'01', title:'届き方',
-        body:'ARR200億円超、登録社数8万社超。数字からも事業の広がりが見えている。'
-      },
-      {
-        kicker:'02', title:'事業',
-        body:'労務管理を起点に、タレントマネジメント、人的資本開示、給与計算へ広げている。'
-      },
-      {
-        kicker:'03', title:'組織',
-        body:'採用・カルチャー・組織づくりの発信が多く、拡大組織の考え方が見える。'
-      },
-      {
-        kicker:'04', title:'働き方',
-        body:'「誰もがその人らしく働ける社会」を掲げ、働く人にまつわる課題に向き合っている。'
-      },
-      {
-        kicker:'05', title:'創業の思い',
-        body:'人事労務の非効率をなくし、働く人と会社の両方をラクにするところから始まった。'
-      },
-      {
-        kicker:'06', title:'転換点',
-        body:'労務SaaSから、人と組織のデータを扱う入口へと見え方が変わってきている。'
-      },
-    ];
-  }
-
   const signals = buildHighlightSignals(c, lastEmp, lastFund);
   const domain = [c.domain1, c.domain2].filter(x =&gt; x &amp;&amp; x !== '—').join('・') || '事業領域';
   const topicPhrase = buildTopicPhrase(c).replace(/で$/,'');
@@ -4973,7 +4885,7 @@ async function loadCompanyIndex() {
       if (Array.isArray(j.companies)) { COMPANY_INDEX = j.companies; return; }
     } catch (e) { /* next */ }
   }
-  if (!COMPANY_INDEX.length) COMPANY_INDEX = STARTUPFILE_FALLBACK_INDEX;
+  if (!COMPANY_INDEX.length) COMPANY_INDEX = [];
 }
 
 function dotColor(c){ return c &amp;&amp; /^#/.test(c) ? c : 'var(--slate,#5A6A80)'; }
@@ -5140,27 +5052,7 @@ const INITIAL_SHOW = 10; // 11件以上はアコーディオン（10件表示→
 //  date は YYYY-MM-DD。src は SRC のキー。
 // ════════════════════════════════════════════════
 // ↓ 既定はオフライン用サンプル。本番では data/{company}.json を読み込んで置き換える。
-let FEED = [
-  {date:'2026-06-18', src:'official', title:'SmartHR、人事データ分析機能「HR Insight」を正式リリース', url:'https://smarthr.example.com/news/hr-insight'},
-  {date:'2026-06-12', src:'pr',       title:'SmartHR、勤怠・給与領域とのAPI連携を強化', url:'https://smarthr.example.com/news/api-partner'},
-  {date:'2026-06-05', src:'gnews',    title:'人事労務クラウド市場、人的資本経営ニーズを背景に拡大基調', url:'https://news.google.com/'},
-  {date:'2026-05-27', src:'blog',     title:'プロダクト横断で従業員データを扱うための設計思想を公開', url:'https://smarthr.example.com/blog/data-platform'},
-  {date:'2026-05-10', src:'note',     title:'SmartHRの組織づくり：マルチプロダクト化に合わせたチーム設計', url:'https://smarthr.example.com/note/org'},
-  {date:'2026-04-20', src:'pr',       title:'SmartHR、タレントマネジメント領域の機能群を刷新', url:'https://smarthr.example.com/news/talent-management'},
-  {date:'2026-04-02', src:'official', title:'人的資本レポートのサンプルテンプレートを公開', url:'https://smarthr.example.com/news/human-capital-report'},
-  {date:'2026-03-18', src:'gnews',    title:'大企業での人事DX導入、労務管理からデータ活用へ広がる動き', url:'https://news.google.com/'},
-  {date:'2026-02-25', src:'note',     title:'エンタープライズ顧客に向き合うカスタマーサクセス体制を紹介', url:'https://smarthr.example.com/note/cs-enterprise'},
-  {date:'2026-01-15', src:'official', title:'年末調整機能のアップデートと法改正対応を発表', url:'https://smarthr.example.com/news/year-end-adjustment'},
-  {date:'2025-12-12', src:'official', title:'働き方制度と組織文化に関する社内レポートを公開', url:'https://smarthr.example.com/news/culture-report'},
-  {date:'2025-11-20', src:'gnews',    title:'SmartHR、ARR200億円突破と複数メディアが報道', url:'https://news.google.com/'},
-  {date:'2025-09-18', src:'blog',     title:'人事データ基盤としてのSmartHR Plus連携の現在地', url:'https://smarthr.example.com/blog/plus'},
-  {date:'2025-05-22', src:'pr',       title:'サービス10周年にあわせ、今後のプロダクト戦略を発表', url:'https://smarthr.example.com/news/10th-strategy'},
-  {date:'2025-03-10', src:'official', title:'創業期からの歩みと経営体制の節目について発表', url:'https://smarthr.example.com/news/founder-transition'},
-  {date:'2024-12-01', src:'gnews',    title:'SmartHR、Series E相当の大型資金調達を実施と報道', url:'https://news.google.com/'},
-  {date:'2024-09-15', src:'note',     title:'本社移転とこれからの働き方に関する発信を公開', url:'https://smarthr.example.com/note/workstyle'},
-  {date:'2024-03-20', src:'blog',     title:'大規模プロダクト運用を支える基盤刷新の取り組み', url:'https://smarthr.example.com/blog/platform'},
-  {date:'2023-09-01', src:'official', title:'タレントマネジメント機能の提供開始を発表', url:'https://smarthr.example.com/news/talent-launch'},
-];
+let FEED = [];
 // ════════════════════════════════════════════════
 //  描画
 // ════════════════════════════════════════════════
@@ -5945,7 +5837,7 @@ if (document.readyState === 'loading') {
 <script>
 /* =========================================================
    StartupFile dynamic bridge v4
-   - 添付モックのCSS/HTML構造は変更しない
+   - 既存のCSS/HTML構造は変更しない
    - GASデータが取れる場合だけ、同じクラス構造に流し込む
    - 詳細ページのURL遷移を ?view=detail&id=...&tab=... に統一
    ========================================================= */
@@ -6064,8 +5956,16 @@ if (document.readyState === 'loading') {
     });
   }
 
+  function emptyDataHtml(message){
+    return `<div style="padding:16px 14px;border:1px dashed #DDE3EA;border-radius:10px;background:#fff;color:#7A8494;font-size:11.5px;line-height:1.6;min-width:240px">${esc(message || 'データ準備中です。')}</div>`;
+  }
+
   function renderIntoElement(el, items, label){
-    if(!el || !items || !items.length) return;
+    if(!el) return;
+    if(!items || !items.length){
+      el.innerHTML = emptyDataHtml('該当するデータはまだありません。');
+      return;
+    }
     el.innerHTML = items.slice(0, 12).map(x => activityCardHtml(x, label)).join('');
     bindDetailCards(el);
   }
@@ -6083,15 +5983,40 @@ if (document.readyState === 'loading') {
     const shelves = data && data.shelves;
     if(!ts && !shelves) return;
     // :nth-of-type は section-head など他の div も数えてしまうため使わない。
-    // モックHTMLの構造を維持しつつ、クラス単位で配列化して差し込む。
+    // 既存HTMLの構造を維持しつつ、クラス単位で配列化して差し込む。
     renderIntoElement(sectionGroup('#weekly', '.sf-card-group', 0, '.sf-card-shelf'), (ts && ts.weekly && ts.weekly.later_stage) || (shelves && shelves.featured) || [], 'シリーズC以降');
     renderIntoElement(sectionGroup('#weekly', '.sf-card-group', 1, '.sf-card-shelf'), (ts && ts.weekly && ts.weekly.early_stage) || [], 'シリーズA/B');
-    renderIntoElement(sectionGroup('#learning', '.sf-card-group', 0, '.sf-card-row'), (ts && ts.learning && ts.learning.business) || (shelves && shelves.product) || [], '事業');
-    renderIntoElement(sectionGroup('#learning', '.sf-card-group', 1, '.sf-card-row'), (ts && ts.learning && ts.learning.org) || (shelves && shelves.org) || [], '組織');
+
+    // 変化のサイン：固定サンプルを残さずGASの実データへ置換する。
+    renderIntoElement(sectionGroup('#growth', '.sf-card-group', 0, '.sf-card-row'), (ts && ts.growth && ts.growth.headcount) || (shelves && shelves.growing) || [], '社員数成長');
+    renderIntoElement(sectionGroup('#growth', '.sf-card-group', 1, '.sf-card-row'), (ts && ts.growth && ts.growth.funding) || (shelves && shelves.funding) || [], '資金調達');
+    renderIntoElement(sectionGroup('#growth', '.sf-card-group', 2, '.sf-card-row'), (ts && ts.growth && ts.growth.next_signal) || [], '次の動き');
+
+    // 「会社の見方」は、既存HTML上の3グループすべてを実データで埋める。
+    const learningBusiness = ((ts && ts.learning && ts.learning.business) || []).concat((ts && ts.learning && ts.learning.delivery) || []);
+    const learningOrg = ((ts && ts.learning && ts.learning.org) || []).concat((ts && ts.learning && ts.learning.workstyle) || []);
+    const learningStory = ((ts && ts.learning && ts.learning.founder) || []).concat((ts && ts.learning && ts.learning.turning) || []);
+    renderIntoElement(sectionGroup('#learning', '.sf-card-group', 0, '.sf-card-row'), learningBusiness.length ? learningBusiness : ((shelves && shelves.product) || []), '事業・届き方');
+    renderIntoElement(sectionGroup('#learning', '.sf-card-group', 1, '.sf-card-row'), learningOrg.length ? learningOrg : ((shelves && shelves.org) || []), '組織・働き方');
+    renderIntoElement(sectionGroup('#learning', '.sf-card-group', 2, '.sf-card-row'), learningStory, '創業・転換点');
+
+    // 「企業の思い」も全グループを実データへ置換する。
     renderIntoElement(sectionGroup('#thoughts', '.sf-card-group', 0, '.sf-card-row'), (ts && ts.thoughts && ts.thoughts.founder) || [], '創業背景');
+    const futureThoughts = ((ts && ts.thoughts && ts.thoughts.future) || []).concat((ts && ts.thoughts && ts.thoughts.philosophy) || []);
+    renderIntoElement(sectionGroup('#thoughts', '.sf-card-group', 1, '.sf-card-row'), futureThoughts, '目指す世界');
+
     renderIntoElement(sectionGroup('#other', '.sf-other-block', 0, '.sf-card-row'), (ts && ts.recent && ts.recent.management) || [], '経営・組織');
     renderIntoElement(sectionGroup('#other', '.sf-other-block', 1, '.sf-card-row'), (ts && ts.recent && ts.recent.product) || [], '新サービス');
     renderIntoElement(sectionGroup('#other', '.sf-other-block', 2, '.sf-card-row'), (ts && ts.recent && ts.recent.partnership) || [], '事業提携');
+  }
+
+  function clearStaticTopSamples(message){
+    const msg = message || 'データを読み込んでいます。';
+    document.querySelectorAll('#weekly .sf-card-shelf, #growth .sf-card-row, #learning .sf-card-row, #thoughts .sf-card-row, #other .sf-card-row').forEach(el => {
+      el.innerHTML = emptyDataHtml(msg);
+    });
+    const stageCards = document.getElementById('sf-stage-cards');
+    if(stageCards) stageCards.innerHTML = emptyDataHtml(msg);
   }
 
   function decorateStaticCards(){
@@ -6166,14 +6091,30 @@ if (document.readyState === 'loading') {
     }
   }
 
+  function showDetailUnavailable(message){
+    const set = (sel, val) => { const el = document.querySelector(sel); if(el) el.textContent = val; };
+    set('.detail-breadcrumb', 'StartupFile / 企業詳細');
+    set('.co-name-current', 'データを読み込めませんでした');
+    set('.co-hook-current', message || '企業データを取得できませんでした。');
+    set('.co-overview-current', '時間をおいて再読み込みしてください。');
+    set('.detail-one-line-text', '');
+  }
+
   async function loadAndApplyDetail(id, tab){
     if(!id) return;
     patchFrameRoute(id, tab || 'focus');
-    if(!API_URL) return;
+    if(!API_URL){
+      showDetailUnavailable('データ取得先が設定されていません。');
+      return;
+    }
     try{
       const j = await fetchJson(`${API_URL}?id=${encodeURIComponent(id)}&news=1&nocache=1&t=${Date.now()}`);
       if(j && j.company) updateDetailHero(j.company);
-    }catch(e){ console.warn('[StartupFile] detail load failed:', e); }
+      else showDetailUnavailable('該当する企業データが見つかりませんでした。');
+    }catch(e){
+      console.warn('[StartupFile] detail load failed:', e);
+      showDetailUnavailable('企業データを取得できませんでした。');
+    }
   }
 
   function applyRoute(){
@@ -6185,8 +6126,7 @@ if (document.readyState === 'loading') {
       setViewNoScroll('detail');
       loadAndApplyDetail(id || 'c0001', tab);
     }else{
-      setViewNoScroll('detail');
-      loadAndApplyDetail('c0001', 'focus');
+      setViewNoScroll('top');
     }
   }
 
@@ -6213,10 +6153,13 @@ if (document.readyState === 'loading') {
 
   async function initBridge(){
     patchViewButtons();
+    clearStaticTopSamples('データを読み込んでいます。');
     const data = await loadTopData();
     if(data){
       applyDynamicStageData(data);
       applyTopSections(data);
+    }else{
+      clearStaticTopSamples('データを取得できませんでした。');
     }
     decorateStaticCards();
     applyRoute();
