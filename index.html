@@ -8,7 +8,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#ffffff">
 <!-- Compatible with ZUKAN V7.0.6 H2 GAS snapshot API -->
-<title>ZUKAN V7.0.7｜成長企業図鑑</title>
+<title>ZUKAN V7.0.9｜成長企業図鑑</title>
 <style>
 :root{--ink:#122645;--sub:#536781;--muted:#60728b;--blue:#1e56db;--line:#dfe7f1;--tint:#edf4ff;--body:#f6f8fc;--radius:16px;--shadow:0 3px 10px rgba(27,68,127,.045);--nav:72px;--w:1184px;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic Medium","Yu Gothic","Noto Sans JP",Meiryo,system-ui,sans-serif;font-size:15px;color:var(--ink);background:var(--body);line-height:1.75;font-feature-settings:"palt" 0;font-variant-numeric:tabular-nums}
 *{box-sizing:border-box}body,h1,h2,h3,h4,p,dl,dd{margin:0}body{min-width:300px}button,input,textarea,select{font:inherit;color:inherit}button,a,select,summary,input[type=file]{-webkit-tap-highlight-color:transparent;cursor:pointer}button{border:0;background:none;padding:0}a{color:inherit;text-decoration:none}input,textarea,select{min-width:0}form{margin:0}a,button,h1,h2,h3,p,td,th,dd,summary,small{overflow-wrap:anywhere}svg{display:block;flex:none}button,a,.card,summary{transition:color .16s,background-color .16s,box-shadow .16s,border-color .16s,transform .16s}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid #6199fe;outline-offset:3px}button:disabled{opacity:.5}html{scroll-padding-top:calc(var(--nav) + 60px)}[hidden]{display:none!important}
@@ -2652,7 +2652,7 @@ a.ext{white-space:nowrap}
 </div></main>
 <footer><div class="wrap reviewLegend"><div class="dbAuditLegend"><b>データベース照合</b><span class="dbAuditExternal">黄色　確認用の文章</span><span class="dbAuditConditional">淡黄色　確認用の数値・ダミー</span><span class="dbAuditDetail">「ダミー」の数値・発言は架空です</span><span class="dbAuditDetail">通常色　Excel由来／共通UI</span></div></div><div class="wrap spread">
 <a href="#home" class="brand">成長企業図鑑</a>
-<p>ZUKAN V7.0.7　プロトタイプ　掲載内容は各調査日時点のものです。</p>
+<p>ZUKAN V7.0.9　プロトタイプ　掲載内容は各調査日時点のものです。</p>
 <button type="button" class="plain" id="footWidth" data-a="viewWidths" aria-haspopup="dialog" hidden>画面幅を確認</button><button type="button" class="plain" id="footReview" hidden data-a="toggleDemo"></button><button type="button" class="plain active" data-a="info">データについて</button>
 </div></footer>
 <aside id="dock" aria-label="比較リスト" hidden></aside>
@@ -3097,7 +3097,7 @@ function deals13(c,y){return c.f.filter(f=>f[0]===y)}
 function funding13(c,y){
  const rows=deals13(c,y)
  if(!rows.length)return ''
- return '<div class="fund13">'+rows.map(f=>'<div><strong>'+y+'年　'+e(f[1]||'資金調達')+(f[8]?' ・ '+e(f[8]):'')+(fiscalAmount(f)?'　'+numExact12(f[2])+'億円':'')+'</strong> '+ext(f[5],'調達の出典')+'</div>').join('')+'</div>'
+ return '<div class="fund13">'+rows.map(f=>'<div><strong>'+y+'年　'+e(f[1]||'資金調達')+(f[8]?' ・ '+e(f[8]):'')+(fiscalAmount(f)?'　'+approx709(f)+numExact12(f[2])+'億円':'')+'</strong> '+ext(f[5],'調達の出典')+'</div>').join('')+'</div>'
 }
 function trail12(c,y){
  const rows=[-1,0,1].map(d=>c.h.find(r=>r[0]===y+d&&r[1]>0)).filter(Boolean)
@@ -3185,7 +3185,7 @@ function point12(c){
  const reach=[1000,500,300,100,50,30].find(n=>c.h.some(h=>h[1]>=n)&&c.h.some(h=>h[1]<n&&c.h.some(r=>r[0]>h[0]&&r[1]>=n)))
  if(reach){const h=c.h.filter(h=>h[1]>=reach).at(-1);return h[0]+'年に社員'+num(reach)+'人以上を初めて記録'}
  const f=c.f.find(x=>fiscalAmount(x)&&+x[2]>0)
- if(f)return f[0]+'年に'+numExact12(f[2])+'億円の資金調達を記録'
+ if(f)return f[0]+'年に'+approx709(f)+numExact12(f[2])+'億円の資金調達を記録'
  return c.turn.length+'件の転換点から事業の歩みをたどる'
 }
 function numExact12(n){return Number(n).toLocaleString('ja-JP',{maximumFractionDigits:6})}
@@ -3294,7 +3294,7 @@ function caseTile({c,ix,ev,y,people,deal,multi}){
  const target={id:c.id,tab:'growth',year:y,entry:ix,via:'home',topic:caseTopic}
  const eventLabel=String(ev[2]).replace(/^（回顧）/,'')
  const plot=people&&c.h.length>=2?traceGraphic(c,y).replaceAll('資金調達と転換点','テーマに該当する出来事'):''
- const value=deal&&fiscalAmount(deal)?numExact(deal[2])+'億円':''
+ const value=deal&&fiscalAmount(deal)?approx709(deal)+numExact(deal[2])+'億円':''
  function numExact(s){return Number(s).toLocaleString('ja-JP',{maximumFractionDigits:6})}
  const funding=deal?`<div><dt>${multi?'同年の調達例':'同年の資金調達'}</dt><dd>${e(deal[1])} ${value?'<b>'+e(value)+'</b>':''}</dd></div>`:''
  return `<article class="caseTile">
@@ -4345,7 +4345,7 @@ function updates4(list){
  return title('保存企業の最近の変化','出来事の記録年が新しい順に、最大24件を表示します。')+'<div class="pinList4">'+rows.map(({c,t})=>'<article><div><small>'+e(c.name)+'　'+t[0]+'年　'+e(eventName4(t)||'出来事')+'</small>'+link('company',{id:c.id,past:t[0],ix:c.e.indexOf(t),mode:'year'},e(title32(t))+' '+ic('right',14),'pinTitle4')+'</div>'+pinButton4(stampKey4(c,t[0],c.e.indexOf(t)))+'</article>').join('')+'</div>'
 }
 function quick15(c){
- const rows=c.h.filter(r=>r[1]>0&&r[0]!==head(c)[0]).reverse()
+ const rows=annual707(c.h).filter(r=>r[1]>0&&r[0]!==head(c)[0]).reverse()
  if(rows.length<2)return ''
  const list=[...new Set([rows[0],rows[Math.floor(rows.length/2)],rows.at(-1)])]
  return '<div class="flex15 quick15"><b>この会社の過去を見る</b>'+list.map(r=>link('company',{id:c.id,tab:'growth',year:r[0],fromtab:'overview'},r[0]+'年・社員'+num(r[1])+'人の頃 '+ic('right',13))).join('')+'</div>'
@@ -4599,7 +4599,7 @@ function chart(list,age=false,field='h',focus=null){
   g+=sorted.map(([t,v,rawYear],j)=>{
    const prev=sorted[j-1],nx=x(t)+shift,yy=y(v)
    const mark=field==='h'?`<circle r="${focus===t?8:5.8}" stroke="white" stroke-width="1.8" fill="${color}"/>`:`<rect rx="2" x="${-bw/2}" width="${bw}" height="${Math.max(1,b-yy)}" fill="${color}" opacity="${focus===t?1:.76}"/>`
-   const label=c.name+' '+rawYear+'年 '+fmtAmount(v)+(field==='h'?'人':'億円')
+   const label=c.name+' '+rawYear+'年 '+(field==='f'?approx709(c.f.find(t=>t[0]===rawYear&&fiscalAmount(t)&&+t[2]===v)):'')+fmtAmount(v)+(field==='h'?'人':'億円')
    return (prev&&field==='h'&&prev[0]+1===t?`<path d="M${x(prev[0])+shift} ${y(prev[1])}L${nx} ${yy}" stroke="${color}" stroke-width="3"/>`:'')+`<g transform="translate(${nx} ${yy})">${touch(rawYear,label,mark)}</g>`
   }).join('')
  }
@@ -4815,13 +4815,13 @@ function companyArticles(c){
   for(const url of urls(t[7]))if(/^https?:\/\/[^/]+\/[^?#]+/.test(url))remember(sources,articleURL(url),t)
  }
  return getNews([c],true).map(r=>{
-  const t=c.e[r.index]||sources.get(articleURL(r.url))||titles.get(pressKey(r.text))
+  const t=c.e[r.index]||(r.eventId?null:sources.get(articleURL(r.url))||titles.get(pressKey(r.text)))
   return {...r,t,kind:classify27(r,t)}
  })
 }
 function newsStory(r){
  const label=topic27.find(([k])=>k===r.kind)[1]
- const source=r.index>=0?(r.t?.[4]||'年表の出典'):r.by
+ const source=r.by==='年表より'?(r.t?.[4]||'年表の出典'):r.by
  return `<article class="d27event pressStory"><time class="d27time" datetime="${r.date}">${r.date.replaceAll('-','.')}</time><div><div class="d27meta">${chip(label,'category-'+r.kind)}<span>${e(source)}</span></div><h4><a class="newsheadline" target="_blank" rel="noopener noreferrer" href="${e(r.url)}">${e(r.text)} ${ic('out',15)}</a></h4>${r.t?growthLink(r.c,r.t,r.t[0]+'年の出来事を見る','news'):''}${earlier15(r)}</div></article>`
 }
 function companyNewsList(){
@@ -5083,7 +5083,7 @@ function calendarCompare(list){
   const events=c.turn.filter(t=>t[0]===y)
   const fx=amounts[0]||deals[0]
   const extra=deals.length>1?(amounts.length?'記載額の最大':'うち1件'):''
-  const money=fx?`<strong>${amounts.length?fmtAmount(fx[2])+'<small>億円</small>':'金額の記載なし'}</strong><span>${e(fx[1])}${extra?' ・ '+extra:''}</span>`:'<span>記録なし</span>'
+  const money=fx?`<strong>${amounts.length?approx709(fx)+fmtAmount(fx[2])+'<small>億円</small>':'金額の記載なし'}</strong><span>${e(fx[1])}${extra?' ・ '+extra:''}</span>`:'<span>記録なし</span>'
   const jump={id:c.id,tab:'growth',year:y}
   return `<article class="gaYearCard" style="--series:${CSET[i]}"><div>${coLink(c,e(c.name)+ic('right',15),'gaYearName')}</div>
    <dl><div><dt>社員数</dt><dd>${h?'<strong>'+num(h[1])+'<small>人</small></strong>'+yearDelta30(c,y):'<span>記録なし</span>'}</dd></div><div><dt>資金調達${deals.length?' ・ '+deals.length+'件':''}</dt><dd>${money}</dd></div></dl>
@@ -5113,7 +5113,7 @@ function compare(only=false){
   h+='<!--jump34-->'+topicBridge(list,compareTopic(list))+calendarCompare(list)
   h+=panel(title(compareField==='h'?'社員数の推移':'最大調達額の推移')+'<div class="chips">'+pills([['h','社員数（人）'],['f','最大調達額（億円）']],'comparefield',compareField)+'</div><div class="chips axis">'+pills([['age','設立からの経過年数'],['year','西暦']],'axis',axis)+'</div><div class="legend">'+list.map((c,i)=>`<span style="--series:${CSET[i]}">${e(c.name)}</span>`).join('')+'</div>'+chart(list,axis==='age',compareField)+muted((axis==='age'?'設立年は0年。':'')+(compareField==='f'?'数値がある各年最大の調達1件を表示します。':'各社の基準日・連結範囲が異なる場合があります。欠損年は補間しません。')))
   add('社員数の記録',c=>c.h.length?disclosure(num(c.h.length)+'件を見る',c.h.map(v=>disclosure((axis==='age'&&c.year?v[0]-c.year+'年後 ・ ':'')+e(v[6]||v[0]+'年')+'　'+num(v[1])+'人',fmt(v[2])+' '+ext(v[3]))).join('')):'')
-  add('資金調達の記録',c=>c.f.length?disclosure(num(c.f.length)+'件の調達を見る',c.f.map(t=>'<p>'+t[0]+'年　'+e(t[1])+' '+e(fiscalAmount(t)?fmtAmount(t[2])+'億円':t[2])+' '+ext(t[5])+'</p>').join('')):'')
+  add('資金調達の記録',c=>c.f.length?disclosure(num(c.f.length)+'件の調達を見る',c.f.map(t=>'<p>'+t[0]+'年　'+e(t[1])+' '+e(fundingLabel(t))+' '+ext(t[5])+'</p>').join('')):'')
   add('直近の調達記録',c=>{const t=c.f[0];return t?e([t[9]||t[0]+'年',t[1],t[10],fundingLabel(t)].filter(Boolean).join(' ・ '))+' '+ext(t[5]):''})
   add('累計調達額',c=>{const r=c.r.find(v=>/^(累計調達額|累計資金調達額|資金調達累計額)$/.test(v[1])&&urls(v[4]).length);return r?e(r[0]+'年 '+r[2])+' '+ext(r[4]):''})
   add('直近の転換点',c=>c.turn.slice(0,3).map(t=>disclosure(t[0]+'年　'+e(t[2]),fmt(t[6])+' '+ext(t[7]))).join(''))
@@ -5561,7 +5561,7 @@ document.addEventListener('click',ev=>{
 
 function info(){
  importVersion++;newModel=null
- modal(`<h2>データの更新・管理</h2><button type="button" class="btn primary" hidden id="start516">調査・入力の確認候補を見る</button><div id="review516"></div><p class="z391intro">ZUKAN V7.0.7</p><section id="z39panel" aria-label="データ管理"><p id="z39msg" class="note" role="status">管理情報を読み込んでいます…</p><div id="z39stats"></div><div class="z39buttons"><button type="button" id="z39status" class="btn">状況を確認</button><button type="button" id="z39news" class="btn" disabled>ニュース手動取得</button><button type="button" id="z39reload" class="btn primary" disabled>DB再読み込み</button><button type="button" id="z39toggle" class="btn" disabled>自動更新の設定</button></div><p class="note">手動・定期取得は合計で原則1時間に1回、最大10社。既存記事は保持されます。</p></section><details class="z391about"><summary>この図鑑について・表示条件</summary><h3>この図鑑について</h3><p>事業や組織の変化を、企業の過去から現在までたどる図鑑です。企業の優劣や将来の成長を保証するものではありません。</p><div class="notice"><b>内部確認用 ・ ${num(all.length)}社</b><br>V6.5.0 DBの確認用データです。公開承認とは異なります。ファイルの外部公開はお控えください。</div>
+ modal(`<h2>データの更新・管理</h2><button type="button" class="btn primary" hidden id="start516">調査・入力の確認候補を見る</button><div id="review516"></div><p class="z391intro">ZUKAN V7.0.9</p><section id="z39panel" aria-label="データ管理"><p id="z39msg" class="note" role="status">管理情報を読み込んでいます…</p><div id="z39stats"></div><div class="z39buttons"><button type="button" id="z39status" class="btn">状況を確認</button><button type="button" id="z39news" class="btn" disabled>ニュース手動取得</button><button type="button" id="z39reload" class="btn primary" disabled>DB再読み込み</button><button type="button" id="z39toggle" class="btn" disabled>自動更新の設定</button></div><p class="note">手動・定期取得は合計で原則1時間に1回、最大10社。既存記事は保持されます。</p></section><details class="z391about"><summary>この図鑑について・表示条件</summary><h3>この図鑑について</h3><p>事業や組織の変化を、企業の過去から現在までたどる図鑑です。企業の優劣や将来の成長を保証するものではありません。</p><div class="notice"><b>内部確認用 ・ ${num(all.length)}社</b><br>V6.5.0 DBの確認用データです。公開承認とは異なります。ファイルの外部公開はお控えください。</div>
  ${demoSettings()}
  ${!layoutSeed&&demoCompanies().length?btn('viewWidths','現在のページの画面幅を確認','btn','','aria-haspopup="dialog"'):''}
  ${disclosure('表示条件と出典','V6.5.0統合DBの内部確認用。対象外・掲載禁止指定を除き、未調査・要再調査も含みます。記事と年表は企業IDと出来事IDで対応付けます。')}
@@ -6222,6 +6222,11 @@ function serviceAndModel(c){
  return proBlock('事業の仕組み',content,'modelBlock')
 }
 function capitalFacts(c){
+ const latest=c.f[0]
+ if(latest){
+  const text=[latest[9]||latest[0]+'年',latest[1],latest[10],fundingLabel(latest)].filter(Boolean).join(' ・ ')
+  return '<div class="capitalStats" role="group" aria-label="資金調達"><div class="capFact"><div class="capLine"><small>直近の調達記録</small>'+ext(latest[5])+'</div><b>'+e(text)+'</b></div></div>'
+ }
  const fields=[10,13].filter(i=>c.m[i]&&urls(c.m[i+1]).length)
  if(!fields.length)return ''
  return '<div class="capitalStats" role="group" aria-label="資金調達">'+fields.map(i=>`<div class="capFact"><div class="capLine"><small>${i===10?'累計調達額（記載値）' :'直近の調達記録'}</small>${ext(c.m[i+1])}</div><b>${e(i===13&&c.displayStage35?c.displayStage35:c.m[i])}</b>${c.m[i+2]?disclosure('集計範囲・補足',fmt(c.m[i+2])):''}</div>`).join('')+'</div>'
@@ -6248,7 +6253,7 @@ const isReview=r=>['ITreview','BOXIL','ITトレンド'].includes(r[1])
 function metricDisplay(r){
  let value=r[2],label=metricLabel(r),count=''
  if(isReview(r)){
-  count=value.match(/（([^（）]*件)）$/)?.[1]||''
+  count=value.match(/（([^（）]*件)）$/)?.[1]||String(r[3]||'').match(/(?:^|\s)([0-9,]+件)$/)?.[1]||''
   value=value.replace(/（[^（）]*件）$/,'')
  }else if(label==='継続率（CMRRベース）')value=value.replace(/^CMRRベース\s*/i,'')
  else if(label==='継続率'&&/^0\.\d+$/.test(value))value=fmtAmount(+value*100)+'%'
@@ -6333,7 +6338,7 @@ function yearly(c){
  return [...m.values()].sort((a,b)=>b.year-a.year)
 }
 const views=Object.entries(groups)
-const yearTag=r=>[r.year+'年',r.h.length?'社員数 '+num(r.h[0][1])+'人':'',r.peak!==null?'最大調達額 '+fmtAmount(r.peak)+'億円':r.f.length?'資金調達あり（金額の数値記録なし）':'',r.pivot?'転換点あり':''].filter(Boolean).join('　')
+const yearTag=r=>[r.year+'年',r.h.length?'社員数 '+num(r.h[0][1])+'人':'',r.peak!==null?'最大調達額 '+peak709(r)+fmtAmount(r.peak)+'億円':r.f.length?'資金調達あり（金額の数値記録なし）':'',r.pivot?'転換点あり':''].filter(Boolean).join('　')
 function pairedChart(c,compact=false){
  const rows=compact?yearly(c).reverse():window41(c),hasH=c.h.length>0,hasF=c.f.length>0
  if(!rows.length||!hasH&&!hasF)return ''
@@ -6393,7 +6398,7 @@ function staffDelta(c,r){
 }
 function growthReading(c,r,preview=false){
  const delta=staffDelta(c,r)
- const f=r.peak!=null?fmtAmount(r.peak)+'億円':r.f.length?'金額の数値なし':'記録なし'
+ const f=r.peak!=null?peak709(r)+fmtAmount(r.peak)+'億円':r.f.length?'金額の数値なし':'記録なし'
  const total=r.f.length>1?'調達記録 '+r.f.length+'件':''
  const tag=preview?'プレビュー':selectedYear?'選択中':'最新の記録'
  return `<div class="readYear"><small>${tag}</small><strong>${r.year}年</strong></div>
@@ -6414,7 +6419,7 @@ function previewRecord(ev){
 }
 function financeList(c,r){
  const delta=staffDelta(c,r)
- const staff=r.h.map(a=>disclosure('<span>社員数　<b>'+num(a[1])+'人</b>'+(delta?' <span class="staffDelta">'+delta+'</span>':'')+'</span>',fmt(a[2])+' '+ext(a[3]))).join('')
+ const staff=r.h.map((a,i)=>disclosure('<span>社員数'+(r.h.length>1?'（'+e(a[6]||a[0])+'）':'')+'　<b>'+num(a[1])+'人</b>'+(i===0&&delta?' <span class="staffDelta">'+delta+'</span>':'')+'</span>',fmt(a[2])+' '+ext(a[3]))).join('')
  const funding=r.f.map(a=>{
   const amount=fundingLabel(a)
   return disclosure('<span class="fundFact">資金調達　'+e(a[1])+'　<b>'+e(amount)+'</b></span>',fmt([a[3],a[4]].filter(Boolean).join('\n'))+' '+ext(a[5]))
@@ -6546,7 +6551,7 @@ function getNews(list,mergePress=false){
    const period=periodFor(date),url=urls(source)[0]
    if(period<0||!url)continue
    const by=/prtimes\.jp\//i.test(url)?'PR TIMES':String(provider||'その他').replace(/\s*RSS$/i,'').trim()||'その他'
-   candidates.push({c,date,period,by,text,url,index:ev5?c.e.findIndex(t=>t[10]?.id===ev5):-1,weight:by==='PR TIMES'?3:by.includes('Google')?1:2})
+   candidates.push({c,date,period,by,text,url,eventId:ev5,index:ev5?c.e.findIndex(t=>t[10]?.id===ev5):-1,weight:by==='PR TIMES'?3:by.includes('Google')?1:2})
   }
   c.e.forEach((t,i)=>{
    const date=t[5]
@@ -6687,8 +6692,10 @@ function syncPeriods34(step=0){
  if(out.textContent!==label)out.textContent=label
 }
 
-function fundingLabel(item){if(item[8])return (fiscalAmount(item)?'会社調達額 '+fmtAmount(item[2])+'億円 ／ ':'')+item[8];
- return fiscalAmount(item)?fmtAmount(item[2])+'億円':item[2]||'金額は出典参照'
+function approx709(t){return t?.[11]==='今回・概算'?'約':''}
+function peak709(r){return approx709(r.f.find(t=>fiscalAmount(t)&&+t[2]===r.peak))}
+function fundingLabel(item){if(item[8])return (fiscalAmount(item)?'会社調達額 '+approx709(item)+fmtAmount(item[2])+'億円 ／ ':'')+item[8];
+ return fiscalAmount(item)?approx709(item)+fmtAmount(item[2])+'億円':item[2]||'金額は出典参照'
 }
 function sourceType(method){
  if(!method)return '出典'
@@ -7086,7 +7093,7 @@ function scaleRecord41(c,n){
  return stages41.get(n).get(c.id)
 }
 function spark41(c,y){
- const hs=c.h.filter(h=>h[1]>0).slice().reverse()
+ const hs=annual707(c.h).filter(h=>h[1]>0).reverse()
  if(hs.length<2)return ''
  const max=Math.max(...hs.map(h=>h[1]))
  return '<div class="spark41" aria-label="年別社員数">'+hs.map(h=>link('company',{id:c.id,tab:'growth',year:h[0]},'<i style="height:'+Math.max(7,h[1]*100/max)+'%"></i><span>'+h[0]+'年　'+num(h[1])+'人</span>',h[0]===y?'selected41':'bar41')).join('')+'</div>'
@@ -7104,7 +7111,8 @@ function scope519(h){
 function note519(r){
  if(!r.h||r.b)return ''
  const line=h=>'<p>'+h[0]+'年 ・ '+num(h[1])+'人　'+e(h[2]||'集計条件の記載なし')+' '+ext(h[3],'出典')+'</p>'
- return disclosure('人数の集計条件',(r.prev?line(r.prev):'')+line(r.h))
+ const dates=r.prev&&String(r.prev[6]).slice(5)!==String(r.h[6]).slice(5)?'<small class="warn15">基準日が異なります（'+e(r.prev[6]||r.prev[0])+' → '+e(r.h[6]||r.h[0])+'）。同じ月日の前年比ではありません。</small>':''
+ return dates+disclosure('人数の集計条件',(r.prev?line(r.prev):'')+line(r.h))
 }
 function category519(t){
  const s=t[2]
@@ -7395,7 +7403,7 @@ function nearby45(c,y,t){
 // H2 status RPC. Never interrupt editing or overwrite a manual reload.
 function watch707(initial){
  let last=initial,busy=false,checked=Date.now()
- const safe=()=>!document.hidden&&!document.querySelector('dialog[open],details[open],input:focus,textarea:focus,select:focus,[contenteditable]:focus')&&!window.getSelection()?.toString()
+ const safe=()=>!document.hidden&&!document.querySelector('dialog[open],details[open]:not(.compareTopic),input:focus,textarea:focus,select:focus,[contenteditable]:focus')&&!window.getSelection()?.toString()
  async function poll(){
   if(busy||!safe()||Date.now()-checked<300000)return
   busy=true;checked=Date.now()
